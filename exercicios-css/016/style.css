@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+p {
+    text-align: justify;
+}
+
+body {
+    background-image: linear-gradient(90deg, #FFE8F0, #CBE2FE);
+}
+
+main {
+    background-color: white;
+    border-radius: 20px;  /* arredondamento das bordas */
+    box-shadow: 5px 5px 15px #8797ac;
+    width: 600px;
+    padding: 10px;  /* espaço livre depois das letras "margem" */
+    margin: auto;  /* centralização do conteúdo (auto = automaticamente no centro da página mas da pra ser pra esquerda e direita) */
+}
+
+h1 {
+    color: #10288C;
+    text-align: center;
+    text-shadow: 1px 1px 2px #1a42e4ab;
+}
+
+h2 {
+    color: #FF4885;
+}
+
+h3 {
+    color: #FF4885;
+}

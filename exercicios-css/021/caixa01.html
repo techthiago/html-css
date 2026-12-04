@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas</title>
+    <style>
+        h1 {
+            /* display: block; = Define o elemento como caixa box-level */
+            /* display: inline; = Define o elemento como caixa inline-level */
+            /* display: inline-block; = Define o elemento como caixa inline-block */
+            background-color: #c1e7de;
+            height: 300px;
+            width: 300px;
+            border: 10px solid #000;
+            /* 
+            border-width: 10px; = Define a largura da borda
+            border-style: solid; = Define o estilo da borda
+            border-color: #000; = Define a cor da borda
+            */
+
+            padding: 20px 25px 30px 35px; /* Espaço interno da caixa, comando dessa forma muda o tamanho da caixa de TODOS os lados */
+            /* padding-top: 20px;  Comando dessa forma muda o tamanho da caixa apenas do lado SUPERIOR */
+            /* padding-right: 20px; Assim apenas do lado DIREITO */
+            /* padding-bottom: 20px; Assim apenas do lado INFERIOR */
+            /* padding-left: 20px; Assim apenas do lado ESQUERDO */
+
+            margin: 20px 25px 30px 35px; /* Espaço externo da caixa, comando dessa forma muda o tamanho da caixa de TODOS os lados */
+            /* margin-top: 20px; = Comando dessa forma muda o tamanho da caixa apenas do lado SUPERIOR */
+            /* margin-right: 20px; Assim apenas do lado DIREITO */
+            /* margin-bottom: 20px; Assim apenas do lado INFERIOR */
+            /* margin-left: 20px; Assim apenas do lado ESQUERDO */
+            /* margin: auto; = Centraliza a caixa horizontalmente */
+
+            outline: 10px solid #007e07; /* Contorno da caixa, não faz parte da caixa, mas é visível 
+            outline-width: 10px; = Define a largura do contorno
+            outline-style: solid; = Define o estilo do contorno
+            outline-color: #007e07; = Define a cor do contorno */
+        }
+
+        a{
+            border: 10px solid #970000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Caixa box-level</h1>
+    <p>Parágrafos são caixas box-level também. mas os <a href="#">links</a> são caixas inline-level.</p>
+</body>
+</html>

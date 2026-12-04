@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping Tags</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #72b7b9;
+            margin: 0;
+        }
+
+        header {
+            background-color: #2f0164;
+            color: #fff;
+            padding: 10px 20px;
+        }
+
+        nav {
+            width: 60px;
+            background-color: #4b1691;
+            color: #fff;
+            padding: 10px;
+            box-shadow: 2px 2px 4px rgba(255, 255, 255, 0.384);
+            
+        }
+
+        nav > a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        nav > a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 12px 20px;
+            background-color: #c9c9c9;
+            margin: 20px;
+            border-radius: 10px 0px;
+            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.384);
+        }
+
+        
+        #assuntos {
+            background-color: #e0e0e0;
+            padding: 10px;
+            margin-bottom: 20px;
+        
+        }
+
+        #noticias {
+            background-color: #f0f0f0;
+            padding: 10px;
+        }
+
+        article {
+            background-color: #fff;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        aside {
+            background-color: #d9d9d9;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #2f0164;
+            color: #fff;
+            text-align: center;
+            padding: 5px;
+            margin: 0px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        div#bola {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.384);
+        }
+
+    </style>
+
+</head>
+<body>
+    <header> <!-- Cabeçalho da página -->
+        <h1>Meu Site</h1>
+        <nav> <!-- Menu de navegação do site -->
+            <a href="#">Home</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+    <main> <!-- Conteúdo principal -->
+        <section id="assuntos"> <!-- Seção do conteúdo principal -->
+            <h1>Bem-vindo ao meu site <div id="bola"></div></h1>
+            
+            <p>Este é um parágrafo de introdução ao conteúdo do site. Aqui você pode encontrar informações sobre diversos assuntos.</p>
+        </section>
+        <section id="noticias"> <!-- Outra seção do conteúdo principal -->
+            <article> <!-- Artigo dentro da seção -->
+                <h2>Título do Artigo</h2>
+                <p>Este é o conteúdo do artigo. Ele pode conter texto, imagens, vídeos e outros elementos.</p>
+                <aside> <!-- Barra lateral do artigo / coisas que não fazem parte do conteudo direto do site / algo extra -->
+                    <p>Este é um conteúdo lateral do artigo.</p>
+                </aside>
+            </article>
+            <article> <!-- Outro artigo dentro da seção -->
+                <h2>Título do Outro Artigo</h2>
+                <p>Este é o conteúdo do outro artigo. Ele pode conter texto, imagens, vídeos e outros elementos.</p>
+                <aside> <!-- Barra lateral do artigo -->
+                    <p>Este é um conteúdo lateral do outro artigo.</p>
+                </aside>
+            </article>
+        </section>
+
+    </main>
+    <footer> <!-- Rodapé da página -->
+        <p>Rodapé da página, Todos os direitos reservados bla bla bla</p>
+    </footer>
+    
+</body>
+</html>

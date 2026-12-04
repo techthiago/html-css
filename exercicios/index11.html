@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Imagens Dinâmicas</h1>
+    <p>Esta é uma página com imagens dinâmicas. É preciso ter a mesma imagem de diferentes tamanhos.</p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png"> <!-- Sempre precisa ser da MENOR imagem para a MAIOR ou da MAIOR para a MENOR -->
+        <source media="(max-width: 1050px)" srcset="imagens/imagem-m.png" type="image/png">
+        <img src="imagens/imagem-g.png" alt="Imagem Dinâmica"> <!-- SEMPRE DEIXAR O NOME DAS MÍDIAS COM TODAS AS LETRAS MINUSCULAS E SEM ESPAÇO -->
+    </picture>
+    <h1>Áudio</h1>
+    <p>Aqui tem áudio super maneiro e tals</p>
+    <audio controls preload="metadata"> <!-- preload = auto (carrega o áudio automaticamente) / metadata (só carrega as informações do áudio, só carrega o áudio quando clicar) -->
+        <source src="midia/boing.mp3" type="audio/mpeg"> <!-- MP3 = mpeg / WAV / OGG-->
+        <source src="midia/boing.ogg" type="audio/ogg"> <!-- Para ter quase 100% de compatibilidade com os navegadores precisa colocar os 3 tipos de áudio -->
+        <source src="midia/boing.wav" type="audio/wav"> <!-- É bom evitar usar o arquivo WAV pois ele é muito pesado -->
+        Seu navegador não suporta áudio, mas você pode baixar o arquivo <a href="midia/boing.mp3" download="boing.mp3" target="_blank">clicando aqui</a>.
+    </audio>
+    <audio controls preload="metadata">
+        <source src="midia/jingle-bells.mp3" type="audio/mpeg">
+        <source src="midia/jingle-bells.ogg" type="audio/ogg"> 
+        <source src="midia/jingle-bells.wav" type="audio/wav">
+        Seu navegador não suporta áudio, mas você pode baixar o arquivo <a href="midia/jingle-bells.mp3" download="jingle-bells.mp3" target="_blank">clicando aqui</a>.
+    </audio>
+    <h1>Vídeo</h1>
+    <h2>Vídeo hospedado no próprio site</h2>
+    <p>Aqui tem um vídeo super maneiro e tals</p>
+    <p>Este vídeo está hospedado no meu próprio servidor:</p>
+    <video controls poster="imagens/video-thumbnail.png" width="720" height="540"> <!-- Poster = miniatura do vídeo / width e height = tamanho do vídeo -->
+        <source src="midia/video-pipas.mp4" type="video/mp4"> <!-- MP4 e M4V = mp4 / WEBM / OGV = ogg -->
+        <source src="midia/video-pipas.webm" type="video/webm"> <!-- Para ter quase 100% de compatibilidade com os navegadores precisa colocar os 4 tipos de vídeo -->
+        <source src="midia/video-pipas.m4v" type="video/mp4">
+        <source src="midia/video-pipas.ogv" type="video/ogg"> 
+        Seu navegador não suporta vídeo, mas você pode baixar o arquivo <a href="midia/video-pipas.mp4" download="video-pipas.mp4" target="_blank">clicando aqui</a>.
+    </video>
+    <h2>Vídeo hospedado em servidor externo</h2>
+    <p>Este vídeo está hospedado em um servidor externo:</p>
+    <h3>YouTube</h3> <!-- Só está funcionando abrindo com o Live Server e alterando o link para: "localhost:5500/" -->
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/6_GCsQRS3kM?si=A1yPyeAfBJjuZW7e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h3>Vimeo</h3> <!-- Ta dando erro de privacidade mas fodase esse carai provavelmente nunca vou usar isso -->
+    <iframe src="https://player.vimeo.com/video/128935277" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+</body>
+</html>

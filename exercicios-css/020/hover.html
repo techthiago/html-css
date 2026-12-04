@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Hover</title>
+    <style>
+
+        div > p { /* > = filho direto */
+            display: none; /* display: none = esconder elemento */
+            transition-duration: 0.4s /* define um "fade-in" e "fade-out" no conteúdo quando o mause passar em cima */
+        }
+
+        div:hover > p {
+            display: block; /* display: block = mostrar elemento */
+            color: blue;
+            background-color: yellow;
+            width: 300px;
+        }
+
+        div:hover {
+            color: red;
+        }
+
+        div {
+            width: 300px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Hover</h1>
+    <p>Passe o mouse sobre os elementos abaixo para ver o efeito de hover</p>
+    <div>
+        Passe o mouse sobre este elemento
+        <p>texto secreto...</p>
+    </div>
+    <p>Fim do exemplo</p>
+</body>
+</html>

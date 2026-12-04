@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borda personalizada</title>
+    <style>
+        h1 {
+            border: 12px solid #000;
+            padding: 10px;
+            border-image-source: url('borda.png.png');
+            border-image-slice: 27;
+            border-image-repeat: repeat;
+
+            /* shorthand: border-image: url('borda.png.png') 27 repeat; */
+
+/*
+:root {                                                 = local "raiz" do arquivo onde da pra guardar e definir as variaveis do arquivo
+    --nome-da-variavel: #ffffff                         = nomeia a variavel assim com dois hifens (--)
+}
+
+color: var(--nome-da-variavel);                         = no resto do arquivo para selecionar a variavel é assim
+*/
+
+/*
+
+* {                                                     = * significa algo GLOBAL, todas as partes do arquivo vão ser afetadas
+    margin: 0px;
+    padding: 0px;
+}
+
+*/
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Borda personalizada</h1>
+</body>
+</html>

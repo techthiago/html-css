@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+
+        /* Seketores Personalizados
+            # = id
+            . = class
+            : = pseudo-classes
+            :: = pseudo-elementos
+            > = seletor filho
+        */
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: #49007a;
+            font-weight: bold;
+        }
+
+        a:visited { /* cor do link visitado / depois de ter sido clicado */
+            color: #00a3d4;
+        }
+
+        a:hover {
+            background-color: #360063;
+            color: #ffffff;
+        }
+
+        a:active { /* cor do link quando estiver sendo clicado */
+            color: #ff00ff;
+            background-color: none;
+        }
+        
+        /* :: = pseudo-elementos */
+
+        a::after { /* adiciona conteúdo depois do link / "a::before" adiciona conteúdo antes do link */
+            content: " (Link externo)";
+            font-size: 12px;
+            color: #ffffff;
+            font-weight: normal;
+        }
+
+        /* 
+        
+        list-style-type: algumacoisa;               = vai trocar o pontinho na frente de cada item para o que estiver aqui
+        list-style-position: inside/outside;        = vai definir se os pontinhos dos itens vão ficar dentro ou fora da caixa de texto
+        columns: numero;                            = define a quantidade de colunas que a lista vai ter 
+
+        */
+
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a href="https://topsonggame.netlify.app" target="_blank">Twenty One Pilots Song Game</a></li>
+        <li><a href="https://www.linkedin.com/in/thiago-soares-114ba4245/" target="_blank">LinkedIn</a></li>
+        <li><a href="https://www.leagueoflegends.com/pt-br/champions/" target="_blank">League of Legends</a></li>
+    </ul>
+</body>
+</html>

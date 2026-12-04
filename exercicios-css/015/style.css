@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+body {
+        background-color: rgb(89, 89, 112);
+        font-family: 'Courier New', Courier, monospace;
+    }
+    h1 {
+        color: rgb(37, 0, 204);
+        background-color: aliceblue;
+    }
+    h2 {
+        color: rgb(255, 76, 210);
+    }
+    p {
+        text-align: justify; 
+        color: aliceblue;
+    }

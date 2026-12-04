@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhando com links</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <h1>Usando links externos</h1>
+    <p>Podemos colocar links para sites externos, ao clicar na palavra ou frase no navegador, o link será aberto em uma nova aba.</p>
+    <p>Exemplo: <a href="https://www.leagueoflegends.com/pt-br/" target="_blank" rel="external">Link</a> que leva para um site super maneiro.</p> <!-- a href= aqui vem a URL / target="_blank" abre o link em uma nova aba / rel="external" indica que é um link externo -->
+    <p>Mas esse <a href="https://topsonggame.netlify.app" target="_blank" rel="external">outro link</a> leva para um site realmente super legal agora.</p> 
+
+    <h1>Usando links internos</h1>
+    <p>Podemos colocar links para páginas internas do nosso site, ao clicar na palavra ou frase no navegador, o link será aberto na mesma aba.</p>
+    <p>Exemplo: <a href="pag02-10.html" target="_self" rel="next">Link</a> que leva para a página 2 do site.</p> <!-- a href= aqui vem o caminho relativo da página / target="_self" abre o link na mesma aba / rel="next" indica que será enviado para a próxima página -->
+    <p>Agora <a href="imagens/pag03-10.html" target="_self" rel="next">esse link</a> leva para um arquivo que está em outra pasta no código mas também faz parte do site</p>
+
+    <h1>Links para downloads</h1>
+        <p>Clique <a href="imagens/Thiago - TCC (1).pdf" download="imagens/Thiago - TCC (1).pdf" type="application/pdf" target="_blank" rel="nofollow">aqui</a> para abrir o PDF.</p> <!-- Sem o atributo "download" ele apenas abre o arquivo em uma nova aba / O atributo "type" especifica o tipo de arquivo e "força" o download em alguns navegadores, no caso de PDF-->
+        <p>Clique <a href="imagens/Thiago - TCC (1).rar" download="imagens/Thiago - TCC (1).rar" type="application/rar" target="_blank" rel="nofollow">aqui</a> para baixar o arquivo rar</p> <!--No arquivo .rar ta baixando mesmo sem os atributos de download e type -->
+
+</body>
+</html>
