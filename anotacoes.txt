@@ -1,233 +1,304 @@
-<link rel="shortcut icon" type="image/x-icon" href="favicon.ico"> <!-- Ícone do site -->
+ÍCONE DO SITE 
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
 
-<img src="htmllogo-200.png" alt="Logo HTML5"> <!-- dentro das "" do img src é só apertar ctrl + espaço e selecionar o arquivo certo -->
+COLOCAR IMAGENS 
+    Imagens do PC = <img src="htmllogo-200.png" alt="Logo HTML5">             <!-- dentro das "" do img src é só apertar ctrl + espaço e selecionar o arquivo certo -->
 
-<img src="https://cdn.iconscout.com/icon/free/png-512/free-javascript-logo-icon-svg-download-png-2284965.png?f=webp&w=256" alt="Logo JavaScript" width="200"> <!-- pra carregar imagens externas é só copiar o link da imagem -->
+    Imagens de fora = <img src="https://cdn.iconscout.com/icon/free/png-512/free-javascript-logo-icon-svg-download-png-2284965.png?f=webp&w=256" alt="Logo JavaScript" width="200">     <!-- link da imagem -->
 
-<p> Frase em que parte é <big>grande</big> e parte é <small>pequena</small> </p> <!-- a tag "big" está obsoleta, mas "small" não -->
+ALGUMAS COISAS 
+    a tag "<big>" está obsoleta, mas "small" não.                         Ex: <p> Frase em que parte é <big>grande</big> e parte é <small>pequena</small> </p>
 
-<p> O comando <code>document.getElementById('teste')</code> é escrito em linguagem JavaScript. </p> <!-- Deixa a fonte do texto monoespaçada -->
-<pre> <!-- Mantém a formatação do texto, como espaços, indentação e quebras de linha -->
+    a tag "<code>" deixa a fonte do texto monoespaçada para fazer descrição de códigos        Ex: <p> O comando <code>document.getElementById('teste')</code> é escrito em linguagem JavaScript. </p>
 
-<blockquote cite="https://www.exemplo.com/livro-tal"> <!-- Link da origem daquilo -->
-        <p>"O conhecimento é poder e a sabedoria é a chave da liberdade além da ignorância que nos mantém presos atráves da falta de conhecimento."</p>
+    a tag "<pre>" mantém a formatação do texto, como espaços, indentação e quebras de linha
 
-<h2>Lista Ordenada</h2> <!-- Quando a ordem dos itens é importante -->
-    <ol type="1" start="1"> <!-- ol = Ordered List | type="1" indica que os itens devem ser numerados com algarismos / type="A" indica que os itens devem ser numerados com letras / type="a" indica que os itens devem ser numerados com letras minúsculas / type="I" indica que os itens devem ser numerados com algarismos romanos / type="i" indica que os itens devem ser numerados com algarismos romanos minúsculos | start="número" indica o número inicial -->
+    a tag "<blockquote cite>" é para citações           Ex: <blockquote cite="https://www.exemplo.com/livro-tal"> <!-- Link da origem daquilo -->
+                                                                <p>"O conhecimento é poder e a sabedoria é a chave da liberdade além da ignorância que nos mantém presos atráves da falta de conhecimento."</p>
 
-<h2>Lista Não Ordenada</h2> <!-- Quando a ordem dos itens não é importante -->
-    <ul type="disc"> <!-- ul = Unordered List | type="disc" indica que os itens devem ser marcados com bolinhas / type="circle" indica que os itens devem ser marcados com círculos / type="square" indica que os itens devem ser marcados com quadrados -->
+LISTAS
+    Lisa Ordenada (Quando a ordem dos itens é importante), usa a tag "<ol>"
+        Ex: <ol type="1" start="1"> 
+                                                                                                                                            <!-- type="1" indica que os itens devem ser numerados com algarismos / type="A" indica que os itens devem ser numerados com letras / type="a" indica que os itens devem ser numerados com letras minúsculas / type="I" indica que os itens devem ser numerados com algarismos romanos / type="i" indica que os itens devem ser numerados com algarismos romanos minúsculos | start="número" indica o número inicial -->
 
-<h2>Lista de Definição</h2> <!-- Quando queremos definir algo -->
-    <dl> <!-- dl = Definition List | termo e a descrição -->
-        <dt>Fechar</dt>
-            <dd>Ato de causar por aí 1</dd> 
-        <dt>Avisa</dt>
-            <dd>Ato de avisar sobre acontecimentos fechantes</dd>
+    Lista Não Ordenada (Quando a ordem dos itens não é importante)
+        Ex: <ul type="disc"> 
+                                                                                                                                            <!-- type="disc" indica que os itens devem ser marcados com bolinhas / type="circle" indica que os itens devem ser marcados com círculos / type="square" indica que os itens devem ser marcados com quadrados -->
 
-<p>Exemplo: <a href="https://www.leagueoflegends.com/pt-br/" target="_blank" rel="external">Link</a> que leva para um site super maneiro.</p> <!-- a href= aqui vem a URL / target="_blank" abre o link em uma nova aba / rel="external" indica que é um link externo -->
+    Lista de Definição (Quando queremos definir algo)
+        Ex: <dl>                                                        <!-- dl = Definition List | termo e a descrição | dt = objeto | dd = definição -->
+                <dt>Fechar</dt>
+                    <dd>Ato de causar por aí 1</dd> 
+                <dt>Avisa</dt>
+                    <dd>Ato de avisar sobre acontecimentos fechantes</dd>
 
-<p>Exemplo: <a href="pag02-10.html" target="_self" rel="next">Link</a> que leva para a página 2 do site.</p> <!-- a href= aqui vem o caminho relativo da página / target="_self" abre o link na mesma aba / rel="next" indica que será enviado para a próxima página -->
+    Algumas configurações:
 
-<p>Agora clique <a href="index10.html" target="_self" rel="prev">aqui</a> para voltar para a página inicial.</p> <!-- rel="prev" indica que é um link para a página anterior -->
-    <p>Agora aqui pode ter o <a href="https://www.leagueoflegends.com/pt-br/" target="_blank" rel="nofollow">link</a> para um patrocio ou algo do tipo, alguem que pagou para ter seu link aqui.</p> <!-- rel="nofollow" indica que o link não deve ser seguido pelo Google para fins de SEO. Ou seja, não você não necessariamente apoia ou recomenda o site linkado, você não se responsabiliza pelo conteúdo do site linkado -->
+        list-style-type: algumacoisa;                                   = vai trocar o pontinho na frente de cada item para o que estiver aqui
+        list-style-position: inside/outside;                            = vai definir se os pontinhos dos itens vão ficar dentro ou fora da caixa de texto
+        columns: numero;                                                = define a quantidade de colunas que a lista vai ter
 
-<h1>Links para downloads</h1>
-        <p>Clique <a href="imagens/Thiago - TCC (1).pdf" download="imagens/Thiago - TCC (1).pdf" type="application/pdf" target="_blank" rel="nofollow">aqui</a> para abrir o PDF.</p> <!-- Sem o atributo "download" ele apenas abre o arquivo em uma nova aba / O atributo "type" especifica o tipo de arquivo e "força" o download em alguns navegadores, no caso de PDF-->
-        <p>Clique <a href="imagens/Thiago - TCC (1).rar" download="imagens/Thiago - TCC (1).rar" type="application/rar" target="_blank" rel="nofollow">aqui</a> para baixar o arquivo rar</p> <!--No arquivo .rar ta baixando mesmo sem os atributos de download e type -->
 
-<source media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png"> <!-- Sempre precisa ser da MENOR imagem para a MAIOR ou da MAIOR para a MENOR -->
+LINKS
+    tag "<a>"
+                                                            Site Externo
+                                                    Ex: <p>Exemplo: <a href="https://www.leagueoflegends.com/pt-br/" target="_blank" rel="external">Link</a> que leva para um site super maneiro.</p> 
+                                                            <!-- a href= aqui vem a URL / target="_blank" abre o link em uma nova aba / rel="external" indica que é um link externo -->
+
+                                                            Página html do site
+                                                    Ex: <p>Exemplo: <a href="pag02-10.html" target="_self" rel="next">Link</a> que leva para a página 2 do site.</p> 
+                                                            <!-- a href= aqui vem o caminho relativo da página / target="_self" abre o link na mesma aba / rel="next" indica que será enviado para a próxima página / rel="prev" indica que é um link para a página anterior / rel="nofollow" indica que o link não deve ser seguido pelo Google para fins de SEO. Ou seja, não você não necessariamente apoia ou recomenda o site linkado, você não se responsabiliza pelo conteúdo do site linkado -->
+
+                                                            Links para downloads
+                                                                    PDF:
+                                                    Ex: <p>Clique <a href="imagens/aquivo.pdf" download="imagens/arquivo.pdf" type="application/pdf" target="_blank" rel="nofollow">aqui</a> para abrir o PDF.</p> 
+                                                            <!-- Sem o atributo "download" ele apenas abre o arquivo em uma nova aba / O atributo "type" especifica o tipo de arquivo e "força" o download em alguns navegadores, no caso de PDF-->
+
+                                                                    .rar:    
+                                                    Ex: <p>Clique <a href="imagens/arquivo.rar" download="imagens/arquivo.rar" type="application/rar" target="_blank" rel="nofollow">aqui</a> para baixar</p> 
+                                                            <!-- No arquivo .rar ta baixando mesmo sem os atributos de download e type -->
+
+RESPONSIVIDADE PARA IMAGENS
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png">          <!-- Sempre precisa ser da MENOR imagem para a MAIOR ou da MAIOR para a MENOR -->
         <source media="(max-width: 1050px)" srcset="imagens/imagem-m.png" type="image/png">
-        <img src="imagens/imagem-g.png" alt="Imagem Dinâmica"> <!-- SEMPRE DEIXAR O NOME DAS MÍDIAS COM TODAS AS LETRAS MINUSCULAS E SEM ESPAÇO -->
+        <img src="imagens/imagem-g.png" alt="Imagem Dinâmica">                                      <!-- SEMPRE DEIXAR O NOME DAS MÍDIAS COM TODAS AS LETRAS MINUSCULAS E SEM ESPAÇO -->
     </picture>
-    <h1>Áudio</h1>
-    <p>Aqui tem áudio super maneiro e tals</p>
-    <audio controls preload="metadata"> <!-- preload = auto (carrega o áudio automaticamente) / metadata (só carrega as informações do áudio, só carrega o áudio quando clicar) -->
-        <source src="midia/boing.mp3" type="audio/mpeg"> <!-- MP3 = mpeg / WAV / OGG-->
-        <source src="midia/boing.ogg" type="audio/ogg"> <!-- Para ter quase 100% de compatibilidade com os navegadores precisa colocar os 3 tipos de áudio -->
-        <source src="midia/boing.wav" type="audio/wav"> <!-- É bom evitar usar o arquivo WAV pois ele é muito pesado -->
-        Seu navegador não suporta áudio, mas você pode baixar o arquivo <a href="midia/boing.mp3" download="boing.mp3" target="_blank">clicando aqui</a>.
-    </audio>
-    <h1>Vídeo</h1>
-    <h2>Vídeo hospedado no próprio site</h2>
-    <p>Aqui tem um vídeo super maneiro e tals</p>
-    <p>Este vídeo está hospedado no meu próprio servidor:</p>
-    <video controls poster="imagens/video-thumbnail.png" width="720" height="540"> <!-- Poster = miniatura do vídeo / width e height = tamanho do vídeo -->
-        <source src="midia/video-pipas.mp4" type="video/mp4"> <!-- MP4 e M4V = mp4 / WEBM / OGV = ogg -->
-        <source src="midia/video-pipas.webm" type="video/webm"> <!-- Para ter quase 100% de compatibilidade com os navegadores precisa colocar os 4 tipos de vídeo -->
-        <source src="midia/video-pipas.m4v" type="video/mp4">
-        <source src="midia/video-pipas.ogv" type="video/ogg">
 
-/* 
-            Medidas Absolutas 
-            px, cm, mm, in, pt, pc
-                        = RECOMENDADO UTILIZAR APENAS "px" e "em"
-            Medidas Relativas
-            em, ex, rem, vw, vh, %
-            */
-            font-size: 1em;
+SOBRE AUDIOS
+    <audio controls preload="metadata">                         <!-- preload = auto (carrega o áudio automaticamente) / metadata (só carrega as informações do áudio, só carrega o áudio quando clicar) -->
+        <source src="midia/boing.mp3" type="audio/mpeg">        <!-- MP3 = mpeg / WAV / OGG-->
+        <source src="midia/boing.ogg" type="audio/ogg">         <!-- Para ter 100% de compatibilidade com os navegadores precisa colocar os 3 tipos de áudio -->
+        <source src="midia/boing.wav" type="audio/wav">         <!-- É bom evitar usar o arquivo WAV pois ele é muito pesado -->
+        Seu navegador não suporta áudio.
+    </audio>
+
+VIDEOS
+    Hospedado no propio PC:
+        <video controls poster="imagens/video-thumbnail.png" width="720" height="540">          <!-- Poster = miniatura do vídeo / width e height = tamanho do vídeo -->
+            <source src="midia/video-pipas.mp4" type="video/mp4">                               <!-- MP4 e M4V = mp4 / WEBM / OGV = ogg -->
+            <source src="midia/video-pipas.webm" type="video/webm">                             <!-- Para ter 100% de compatibilidade com os navegadores precisa colocar os 4 tipos de vídeo -->
+            <source src="midia/video-pipas.m4v" type="video/mp4">
+            <source src="midia/video-pipas.ogv" type="video/ogg">
+
+    Vídeos do YouTube ou Vimeo:
+        <iframe>                                                                                <!-- copiado diretamente do site -->
+
+SOBRE MEDIDAS
+    Medidas Absolutas 
+        px, cm, mm, in, pt, pc
+                                        = RECOMENDADO UTILIZAR APENAS "px" e "em" =
+    Medidas Relativas
+        em, ex, rem, vw, vh, %
+        
+FONTE E ESTILO DE TEXTO
+    font-size: 3em;
 
             /* lighter, normal, bold, bolder | 100-900 */
-            font-weight: normal; /* Peso da fonte = fina "magra" ou grossa "gorda" */
+    font-weight: normal; /* Peso da fonte = fina "magra" ou grossa "gorda" */
 
             /* italico */
-            font-style: italic;
+    font-style: italic;
 
             /* sublinhado/underline */
-            text-decoration: underline;
+    text-decoration: underline;
 
-            /* 'shorthand font' = condensar esses 4 parametros em uma linha de código seguindo a ordem:
-            font-style -> font-weight -> font-size -> font-family  (não precisa conter os 4 parametros necessariamente)
-            exemplo de código:  */
+                                                                                    /* 'shorthand font' = condensar esses 4 parametros em uma linha de código seguindo a ordem:
+                                                                                    font-style -> font-weight -> font-size -> font-family  (não precisa conter os 4 parametros necessariamente)
+                                                                                    exemplo de código:  */
+    Colocar fonte no arquivo .css quando tem o arquivo de fonte no PC
+        @font-face {  
+                    font-family: 'Cloister Black';
+                    src: url('fonts/CloisterBlack.ttf') format('truetype'), url('fonts/Vogue-Regular.otf') format('opentype');
+                    font-weight: normal;
+                    font-style: normal;
+        }                                                                                                   Tipos de format()
+                                                                                                            - opentype = otf 
+                                                                                                            - truetype = ttf
+                                                                                                            - svg
+                                                                                                            - embedded-opentype 
+                                                                                                            - truetype-aat (Apple Advanced Typography) */
+                                                                                                            
+MAIS ALGUMAS COISAS
+    text-indent: 60px;                                  /* text-indent = é um "tab", joga o inicio do texto pra dentro */
+
+        Identificador e Classe                          <!-- id = # | class = . -->
+
+    h1#principal                                        /* Seletor de ID = # (ele é único) */
+
+    .basico                                             /* Seletor de classe = . (pode ter mais de um) */
     
-@font-face {  
-            font-family: 'Cloister Black';
-            src: url('fonts/CloisterBlack.ttf') format('truetype'), url('fonts/Vogue-Regular.otf') format('opentype');
-            font-weight: normal;
-            font-style: normal;
-        } /* @font-face = usado pra quando vc tem o arquivo de fonte baixado no PC
-            Tipos de format()
-            - opentype = otf 
-            - truetype = ttf
-            - svg
-            - embedded-opentype 
-            - truetype-aat (Apple Advanced Typography)
-             */
-        
-text-indent: 60px; /* text-indent = é um "tab", joga o inicio do texto pra dentro */
+    p {
+        line-height: 1em;                               /* line-height = a distância de uma linha para outra */
+    }
 
-<!-- id = # | class = . -->
+    div > p {                                           /* > = filho direto */
+                display: none;                          /* display: none = esconder elemento */
+                transition-duration: 0.4s               /* define um "fade-in" e "fade-out" no conteúdo quando o mause passar em cima */
+    }
 
-h1#principal { /* Seletor de ID = # (ele é único) */
-}
+    div:hover > p {
+                display: block;                         /* display: block = mostrar elemento */
+    }
 
-.basico {   /* Seletor de classe = . (pode ter mais de um) */
-}
+    div p                                               = qualquer paragrafo (p) dentro de div pode estar dentro de outra coisa
 
-p {
-    line-height: 1em;  /* line-height = a distância de uma linha para outra */
-}
 
-div > p { /* > = filho direto */
-            display: none; /* display: none = esconder elemento */
-            transition-duration: 0.4s /* define um "fade-in" e "fade-out" no conteúdo quando o mause passar em cima */
-        }
-
-        div:hover > p {
-            display: block; /* display: block = mostrar elemento */
-
-div p = qualquer paragrafo dentro de div pode estar dentro de outra coisa
-
-/* Seketores Personalizados
-            # = id
-            . = class
-            : = pseudo-classes
-            :: = pseudo-elementos
-            > = seletor filho
-        */
-
-    a:visited { /* cor do link visitado / depois de ter sido clicado */
-    a:active { /* cor do link quando estiver sendo clicado */
-
-/* :: = pseudo-elementos */
-
-        a::after { /* adiciona conteúdo depois do link / "a::before" adiciona conteúdo antes do link */
-
-/* 
-        
-        list-style-type: algumacoisa;               = vai trocar o pontinho na frente de cada item para o que estiver aqui
-        list-style-position: inside/outside;        = vai definir se os pontinhos dos itens vão ficar dentro ou fora da caixa de texto
-        columns: numero;                            = define a quantidade de colunas que a lista vai ter 
-
-        */
-
-<!-- pseudo-classes são usadas para definir um estado especial de um elemento = : -->
-    div:hover { /* hover = quando o mouse passa sobre o elemento | isso é um estado especial ou seja é uma pseudo-classe */
-
-/* display: block; = Define o elemento como caixa box-level */
-            /* display: inline; = Define o elemento como caixa inline-level */
-            /* display: inline-block; = Define o elemento como caixa inline-block */
-            background-color: #c1e7de;
-            height: 300px;
-            width: 300px;
-            border: 10px solid #000;
-            /* 
-            border-width: 10px; = Define a largura da borda
-            border-style: solid; = Define o estilo da borda
-            border-color: #000; = Define a cor da borda
-            */
-
-            padding: 20px 25px 30px 35px; /* Espaço interno da caixa, comando dessa forma muda o tamanho da caixa de TODOS os lados */
-            /* padding-top: 20px;  Comando dessa forma muda o tamanho da caixa apenas do lado SUPERIOR */
-            /* padding-right: 20px; Assim apenas do lado DIREITO */
-            /* padding-bottom: 20px; Assim apenas do lado INFERIOR */
-            /* padding-left: 20px; Assim apenas do lado ESQUERDO */
-
-            margin: 20px 25px 30px 35px; /* Espaço externo da caixa, comando dessa forma muda o tamanho da caixa de TODOS os lados */
-            /* margin-top: 20px; = Comando dessa forma muda o tamanho da caixa apenas do lado SUPERIOR */
-            /* margin-right: 20px; Assim apenas do lado DIREITO */
-            /* margin-bottom: 20px; Assim apenas do lado INFERIOR */
-            /* margin-left: 20px; Assim apenas do lado ESQUERDO */
-            /* margin: auto; = Centraliza a caixa horizontalmente */
-
-            outline: 10px solid #007e07; /* Contorno da caixa, não faz parte da caixa, mas é visível 
-            outline-width: 10px; = Define a largura do contorno
-            outline-style: solid; = Define o estilo do contorno
-            outline-color: #007e07; = Define a cor do contorno */
-
-<body>
-    <header> <!-- Cabeçalho da página -->
-        <h1>Meu Site</h1>
-        <nav> <!-- Menu de navegação do site -->
-            <a href="#">Home</a>
-            <a href="#">Sobre</a>
-            <a href="#">Contato</a>
-        </nav>
-    </header>
-    <main> <!-- Conteúdo principal -->
-        <section id="assuntos"> <!-- Seção do conteúdo principal -->
-            <h1>Bem-vindo ao meu site <div id="bola"></div></h1>
+                                                                                                                    SeLetores Personalizados
+                                                                                                                        # = id
+                                                                                                                        . = class
+                                                                                                                        : = pseudo-classes
+                                                                                                                        :: = pseudo-elementos
+                                                                                                                        > = seletor filho
             
-            <p>Este é um parágrafo de introdução ao conteúdo do site. Aqui você pode encontrar informações sobre diversos assuntos.</p>
-        </section>
-        <section id="noticias"> <!-- Outra seção do conteúdo principal -->
-            <article> <!-- Artigo dentro da seção -->
-                <h2>Título do Artigo</h2>
-                <p>Este é o conteúdo do artigo. Ele pode conter texto, imagens, vídeos e outros elementos.</p>
-                <aside> <!-- Barra lateral do artigo / coisas que não fazem parte do conteudo direto do site / algo extra -->
-                    <p>Este é um conteúdo lateral do artigo.</p>
-                </aside>
-            </article>
-            <article> <!-- Outro artigo dentro da seção -->
-                <h2>Título do Outro Artigo</h2>
-                <p>Este é o conteúdo do outro artigo. Ele pode conter texto, imagens, vídeos e outros elementos.</p>
-                <aside> <!-- Barra lateral do artigo -->
-                    <p>Este é um conteúdo lateral do outro artigo.</p>
-                </aside>
-            </article>
-        </section>
 
-    </main>
-    <footer> <!-- Rodapé da página -->
-        <p>Rodapé da página, Todos os direitos reservados bla bla bla</p>
-    </footer>
+    a:visited {}                                        /* cor do link visitado / depois de ter sido clicado */
+    
+    a:active {}                                         /* cor do link quando estiver sendo clicado */
+
+        Pseudo-elementos:                               /* :: = pseudo-elementos */
+
+    a::after {}                                         /* adiciona conteúdo depois do link / "a::before" adiciona conteúdo antes do link */
+
+        Pseudo-classes: são usadas para definir um estado especial de um elemento 
+
+    div:hover                                           /* hover = quando o mouse passa sobre o elemento | isso é um estado especial ou seja é uma pseudo-classe */
+
+SOBRE MODELO DE CAIXAS
+
+    Algumas configurações:
+        
+        height: 100vh                                   = vh (view height) parte visivel da caixa/body (100 = 100%, pode diminuir a % tmb)
+
+        display: block;                                 = Define o elemento como caixa box-level 
+        display: inline;                                = Define o elemento como caixa inline-level 
+        display: inline-block;                          = Define o elemento como caixa inline-block 
+
+        border: 10px solid #000;                      = Shorthand -> agrupa os comando de baixo em uma só linha
+            border-width: 10px;                         = Define a largura da borda
+            border-style: solid;                        = Define o estilo da borda
+            border-color: #000;                       = Define a cor da borda
+        
+        padding: 20px 25px 30px 35px;                   /* Espaço interno da caixa, comando dessa forma muda o tamanho da caixa de TODOS os lados */
+            padding-top: 20px;                          Comando dessa forma muda o tamanho da caixa apenas do lado SUPERIOR */
+            padding-right: 20px;                        Assim apenas do lado DIREITO */
+            padding-bottom: 20px;                       Assim apenas do lado INFERIOR */
+            padding-left: 20px;                         Assim apenas do lado ESQUERDO */
+
+        margin: 20px 25px 30px 35px;                    /* Espaço externo da caixa, comando dessa forma muda o tamanho da caixa de TODOS os lados */
+            margin-top: 20px;                           = Comando dessa forma muda o tamanho da caixa apenas do lado SUPERIOR */
+            margin-right: 20px;                         Assim apenas do lado DIREITO */
+            margin-bottom: 20px;                        Assim apenas do lado INFERIOR */
+            margin-left: 20px;                          Assim apenas do lado ESQUERDO */
+            margin: auto;                               = Centraliza a caixa horizontalmente */
+
+        outline: 10px solid #007e07;                 /* Contorno da caixa, não faz parte da caixa, mas é visível 
+            outline-width: 10px;                        = Define a largura do contorno
+            outline-style: solid;                       = Define o estilo do contorno
+            outline-color: #007e07;                   = Define a cor do contorno */
+
+    ORGANIZAÇÃO DAS CAIXAS 
+
+        <body>
+            <header>                                                                                                    <!-- Cabeçalho da página -->
+                <h1>Meu Site</h1>
+                <nav>                                                                                                   <!-- Menu de navegação do site -->
+                    <a href="#">Home</a>
+                    <a href="#">Sobre</a>
+                    <a href="#">Contato</a>
+                </nav>
+            </header>
+            <main>                                                                                                      <!-- Conteúdo principal -->
+                <section id="assuntos">                                                                                 <!-- Seção do conteúdo principal -->
+                    <h1>Bem-vindo ao meu site </h1>
+                    <div>
+                    </div>
+                    <p>Este é um parágrafo de introdução ao conteúdo do site</p>
+                </section>
+                <section id="noticias">                                                                                 <!-- Outra seção do conteúdo principal -->
+                    <article>                                                                                           <!-- Artigo dentro da seção -->
+                        <h2>Título do Artigo</h2>
+                        <p>Conteúdo do artigo. Ele pode conter texto, imagens, vídeos e outros elementos.</p>
+                        <aside>                                                                                         <!-- Coisas que não fazem parte do conteudo direto do site / algo extra -->
+                            <p>Este é um conteúdo extra do artigo.</p>
+                        </aside>
+                    </article>
+                    <article>                                                                                           <!-- Outro artigo dentro da seção -->
+                        <h2>Título do Outro Artigo</h2>
+                        <p>Este é o conteúdo do outro artigo.</p>
+                        <aside> <!-- Barra lateral do artigo -->
+                            <p>Este é um conteúdo lateral do outro artigo.</p>
+                        </aside>
+                    </article>
+                </section>
+            </main>
+            <footer>                                                                                                    <!-- Rodapé da página -->
+                <p>Rodapé da página, Todos os direitos reservados bla bla bla</p>
+            </footer>
+
+COMANDO GLOBAL E VARIAVEL EM CSS
+
+    :root {                                                                                                             = local "raiz" do arquivo onde da pra guardar e definir as variaveis do arquivo
+        --nome-da-variavel: #ffffff                                                                                   = nomeia a variavel assim com dois hifens (--)
+    }
+
+    color: var(--nome-da-variavel);                                                                                     = no resto do arquivo para selecionar a variavel é assim
+    
+    * {                                                                                                                 = * significa algo GLOBAL, todas as partes do arquivo vão ser afetadas
+        margin: 0px;
+    }
 
 
-            /* shorthand: border-image: url('borda.png.png') 27 repeat; */
+IMAGEM NO FUNDO DO SITE OU DA CAIXA
 
-/*
-:root {                                                 = local "raiz" do arquivo onde da pra guardar e definir as variaveis do arquivo
-    --nome-da-variavel: #ffffff                         = nomeia a variavel assim com dois hifens (--)
-}
+    background-image: url('imagens/pattern001.png');                                                    /* quando a imagem é muito pequena para o tamanho do local ele replica a imagem  */
+    background-image: url('imagens/wallpaper002.jpg');                                                  /* quando a imagem é muito grande ele mostra apenas uma parte */
+    
+    background-image: url('https://gustavoguanabara.github.io/html-css/imagens/mascote.png');           /* da pra pegar imagem de fora do pc com o link tmb */
+            background-size: 100px 100px; / contain; / cover;                   
+                                                                                                        /* controla o tamanho da imagem colocada no fundo / contain = exibir sempre a imagem completa / cover = vai cobrir a tela inteira  mesmo que precise cortar a imagem */
 
-color: var(--nome-da-variavel);                         = no resto do arquivo para selecionar a variavel é assim
-*/
+            background-repeat: no-repeat;                                                               /* evita o efeito de repetição padrão do css */
+            background-repeat: repeat-x/y;                                                              /* controla o padrão de repetição da imagem na horizontal (X) e vertical (Y) */
 
-/*
+    ALGUMAS CONFIGURAÇÕES
+        Posição da imagem no fundo do site
 
-* {                                                     = * significa algo GLOBAL, todas as partes do arquivo vão ser afetadas
-    margin: 0px;
-    padding: 0px;
-}
+        background-position: left top;                                                                  /* define a posição inicial que vai mostrar da imagem na caixa */
 
-*/
+                    |--------|--------|--------|
+                    |  left  | center | right  |
+                    |  top   |  top   |  top   |
+                    |--------|--------|--------|
+                    |  left  | center | right  |
+                    | center | center | center |
+                    |--------|--------|--------|
+                    |  left  | center | right  |
+                    | bottom | bottom | bottom |
+                    |--------|--------|--------|
+
+    background-attachment: scroll/fixed                                                                 /* imagem rola junto com o conteudo / imagem fixa */
+
+    background: black url('imagens/foto1.jpg') center top no-repeat fixed                               = Shorthand (nessa ordem)
+        essa linha resumiu: background-color: black;
+                            background-image: url('imagens/foto1.jpg');
+                            background-position: center top;
+                            background-repeat: no-repeat;
+                            background-attachment: fixed;
+
+CENTRALIZAÇÃO VERTICAL 
+    Feito em duas divs 
+            -> div externa colocar: 
+                    'position: relative (já é assim padrão não precisa escrever)'
+
+            -> div interna colocar: 
+                    'position: absolute' (ao colocar esse comando é liberado utilizar os dois proximos)
+                    'left: 50%'
+                    'top: 50%'
+
+                    'transform: translate(-50%, -50%)' (transform = transforma caracteristicas especificas)
+                                                       (translate = valores negativos mudam a localização da imagem pra cima e pra esquerda
+                                                                  = valores positivos mudam para a direita e pra baixo)
+
+    
+    

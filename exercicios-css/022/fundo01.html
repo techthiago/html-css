@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagem de Fundo</title>
+    <style>
+        .quadrado {
+            border: 1px solid black;
+            width: 300px;
+            height: 300px;
+            display: inline-block;
+            background-color: rgb(117, 117, 117);
+        }
+
+        #q1 {
+            background-color: aqua;
+        }
+
+        #q2 {
+            background: linear-gradient(to bottom, rgb(25, 211, 0), rgb(117, 0, 226));
+        }
+
+        #q3 {
+            background-image: url('imagens/pattern001.png'); /* quando a imagem é muito pequena para o tamanho do local ele replica a imagem  */
+        }
+
+        #q4 {
+            background-image: url('imagens/wallpaper002.jpg'); /* quando a imagem é muito grande ele mostra apenas uma parte */
+        }
+
+        #q5 {
+            background-image: url('imagens/wallpaper001.jpg');
+        }
+    </style>
+</head>
+<body>
+    <div class="quadrado" id="q1">
+    </div>
+    <div class="quadrado" id="q2">
+    </div>
+    <div class="quadrado" id="q3">
+    </div>
+    <div class="quadrado" id="q4">
+    </div>
+    <div class="quadrado" id="q5">
+    </div>
+</body>
+</html>
