@@ -94,6 +94,8 @@ SOBRE MEDIDAS
 FONTE E ESTILO DE TEXTO
     font-size: 3em;
 
+    font-variant: small-caps 
+
             /* lighter, normal, bold, bolder | 100-900 */
     font-weight: normal; /* Peso da fonte = fina "magra" ou grossa "gorda" */
 
@@ -121,6 +123,8 @@ FONTE E ESTILO DE TEXTO
                                                                                                             
 MAIS ALGUMAS COISAS
     text-indent: 60px;                                  /* text-indent = é um "tab", joga o inicio do texto pra dentro */
+
+    text-transform: uppercase;                          /* transforma o texto todo em letras maiusculas */
 
         Identificador e Classe                          <!-- id = # | class = . -->
 
