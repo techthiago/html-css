@@ -126,6 +126,10 @@ MAIS ALGUMAS COISAS
 
     text-transform: uppercase;                          /* transforma o texto todo em letras maiusculas */
 
+    border-collapse: collapse;                          /* junta duas ou mais bordas das caixas para que fiquem sem espaçamento
+
+    vertical-align: top/bottom/middle;                  /* alinhamento vertical (particularmente melhor pra ser usado em tabelas) 
+
         Identificador e Classe                          <!-- id = # | class = . -->
 
     h1#principal                                        /* Seletor de ID = # (ele é único) */
@@ -304,5 +308,46 @@ CENTRALIZAÇÃO VERTICAL
                                                        (translate = valores negativos mudam a localização da imagem pra cima e pra esquerda
                                                                   = valores positivos mudam para a direita e pra baixo)
 
-    
-    
+TABELAS
+
+    Tag "<table>" delimita a área da tabela
+    Tag "<tr>" = Table Row
+    Tag "<td>" = Table Data
+
+    "<th scope-"col/row">"                                                  = ta informando pro titulo onde vai estar os dados correspondenmtes dele (col = coluna / row = linha)
+    "<td rowspan/colspan="0">"                                              = mescla as células de dados (rowspan = mescla em linhas / colspan = mescla em coluna / e adiciona a quantidade de celulas)
+
+    tbody > tr:nth-child(2n/odd/even) {                                     = efeito zebrado (2n = define que de 2 em 2 ele vai adiquirir a caracteristica colocada / odd e even mesma coisa porem impar ou par)
+        background-color: lightgrey;
+    } 
+
+    "table{position: relative;}"
+    "thead > tr > th {  position: sticky; 
+                        top: -1px;                                          = força o cabeçalho da tabela a ficar fixado no topo do site
+                        background-color: a mesma que é na tabela + todos os detalhes que o cabeçalho normalmente tem}"       
+
+    Hierarquia de Tabelas (Simples)
+
+        TABLE = tabelas
+            TABLE ROW = linha de tabela
+                TABLE HEADER = cabeçalho de tabela
+                TABLE DATA = dado de tabela
+
+    Hierarquia de Tabelas (Complexas)
+        
+        TABLE = tabelas
+            CAPTION
+            THEAD
+                TABLE ROW 
+                    TABLE HEADER 
+                    TABLE DATA 
+
+            TBODY
+                TABLE ROW
+                    TABLE HEADER 
+                    TABLE DATA 
+
+            TFOOT
+                TABLE ROW 
+                    TABLE HEADER 
+                    TABLE DATA 

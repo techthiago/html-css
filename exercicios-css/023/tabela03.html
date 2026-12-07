@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+         table {
+            width: 500px;
+            border-collapse: collapse;
+            position: relative;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+            
+        }
+        
+        thead > tr > th {
+            position: sticky;
+            top: -1px;
+            background-color: aqua;
+        }
+
+        thead, tfoot {
+            background-color: aqua;
+        }
+
+        caption {
+            font-weight: bold;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>mesclando célula</h1>
+    <table>
+        <caption>População dos Estados</caption>
+        <thead>
+            <tr>
+                <th>Estado</th>
+                <th>População</th>
+                <th>População</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td>45 919 049</td>
+                <td>45 919 049</td>
+            </tr>
+            <tr>
+                <td>Minas Gerais</td>
+                <td>21 168 791</td>
+                <td rowspan="3">45 919 049</td>
+            </tr>
+            <tr>
+                
+                <td>17 264 943</td>
+                <td>45 919 049</td>
+            </tr>
+            <tr>
+                
+                <td>17 264 943</td>
+                <td>45 919 049</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td colspan="2">17 264 943</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
