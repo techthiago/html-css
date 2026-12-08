@@ -128,7 +128,14 @@ MAIS ALGUMAS COISAS
 
     border-collapse: collapse;                          /* junta duas ou mais bordas das caixas para que fiquem sem espaçamento
 
+    box-sizing: border-box;                             = faz as bordas fazerem parte da caixa 
+
     vertical-align: top/bottom/middle;                  /* alinhamento vertical (particularmente melhor pra ser usado em tabelas) 
+
+    ::-webkit-scrollbar {                                = deixa a barra de scroll invisivel 
+            width: 0;
+            height: 0;
+    }
 
         Identificador e Classe                          <!-- id = # | class = . -->
 
@@ -142,7 +149,7 @@ MAIS ALGUMAS COISAS
 
     div > p {                                           /* > = filho direto */
                 display: none;                          /* display: none = esconder elemento */
-                transition-duration: 0.4s               /* define um "fade-in" e "fade-out" no conteúdo quando o mause passar em cima */
+                transition-duration: 0.4s               /* define um "fade-in" e "fade-out" no conteúdo quando o mouse passar em cima */
     }
 
     div:hover > p {
@@ -297,10 +304,10 @@ IMAGEM NO FUNDO DO SITE OU DA CAIXA
 CENTRALIZAÇÃO VERTICAL 
     Feito em duas divs 
             -> div externa colocar: 
-                    'position: relative (já é assim padrão não precisa escrever)'
+                    'position: absolute'
 
             -> div interna colocar: 
-                    'position: absolute' (ao colocar esse comando é liberado utilizar os dois proximos)
+                    'position: relative' (ao colocar esse comando é liberado utilizar os dois proximos)
                     'left: 50%'
                     'top: 50%'
 
@@ -313,8 +320,12 @@ TABELAS
     Tag "<table>" delimita a área da tabela
     Tag "<tr>" = Table Row
     Tag "<td>" = Table Data
+    Tag "<colgroup>" = torna possivel criar classes ou ids pra colunas ao usar a tag "<col>" dentro
+        "<col>" = precisa usar a tag col e criar a classe nela
 
-    "<th scope-"col/row">"                                                  = ta informando pro titulo onde vai estar os dados correspondenmtes dele (col = coluna / row = linha)
+
+    "<th scope="col/row">"                                                  = ta informando pro titulo onde vai estar os dados correspondenmtes dele (col = coluna / row = linha)
+    "<th scope="colgroup/rowgroup">"                                        = assim como o 'scope='col/row'' mas quando um conjunto de dados iguais ta em mais de uma coluna ou linha
     "<td rowspan/colspan="0">"                                              = mescla as células de dados (rowspan = mescla em linhas / colspan = mescla em coluna / e adiciona a quantidade de celulas)
 
     tbody > tr:nth-child(2n/odd/even) {                                     = efeito zebrado (2n = define que de 2 em 2 ele vai adiquirir a caracteristica colocada / odd e even mesma coisa porem impar ou par)
@@ -351,3 +362,25 @@ TABELAS
                 TABLE ROW 
                     TABLE HEADER 
                     TABLE DATA 
+    
+    Extra: Responsividade em tabelas
+        Basta envelopar todo o conteúdo da tabela ("<table>") dentro de uma div, dar uma classe ou id para a div e no '<style>' usar:
+
+                overflow-x: auto;
+
+                    Ex: div.tabela {
+                         overflow-x: auto;
+                    }
+
+IFRAME
+    Carrega um site dentro da pagina
+    "<iframe src="https://www.cursoemvideo.com" frameborder="0"></iframe>" = frameborder -> controla a borda do iframe 
+    A tag pode ser modificada normalmente dentro do style
+
+    É possível colocar um parametro no iframe chamado "name" (<iframe name="iframe">) 
+        Agr ao fazer um link é possível colocar o target desse link como o nome escolhido do iframe (<a href="iframe01.html" target="iframe">pagina 1</a>)
+        Com o parametro "srcdoc" pode colocar algo para aparecer no iframe antes de ser enviado outra pagina
+
+    iframe da pra adicionar o seguinte: (mesmo procedimento de colocar videos do YT)
+                                        - Mapas do google e waze
+                                        - Documentos do google como google docs e etc
