@@ -384,3 +384,162 @@ IFRAME
     iframe da pra adicionar o seguinte: (mesmo procedimento de colocar videos do YT)
                                         - Mapas do google e waze
                                         - Documentos do google como google docs e etc
+
+FORMULÁRIOS 
+
+    - Existe uma infinidade de tipos de input que determinam o que a caixa vai conter -
+
+    Forma mais simples:
+
+    <form action="cadastro.php" autocomplete="off">                     = action -> vai fazer o envio das informações colocadas pra algum arquivo /
+        <p>                                                                 / autocomplete off -> não vai sugerir os ultimos inputs na caixa de escrita
+            Nome: 
+            <input type="text" name="nome" id="nome">
+        </p>
+        <p>
+            Idade: 
+            <input type="number" name="idade" id="idade">
+        </p>  
+    </form>
+
+
+    <form action="cadastro.php" autocomplete="off" method="get/post">   = method get -> padrão, vai mostrar as informações colocadas na URL / post -> vai esconder da URL mas ainda da pra achar no f12
+        <p>
+            <label for="nome">Nome:</label>                             = label -> vai conectar o texto a caixa de input, na parte "for=''" colocar o id do input
+            <input type="text" name="nome" id="nome">
+        </p>
+        <p>
+            <label for="idade">Idade:</label> 
+            <input type="number" name="idade" id="idade">
+        </p>
+    </form>
+
+
+    <form action="cadastro.php" method="post" autocomplete="on">        = com o autocomplete on pode ativar autocomplete especificos nos inputs
+        <p>                                                                                                                                ^
+            <label for="usuario">Usuário:</label>                                                                                          |
+            <input type="text" name="usuario" id="usuario" required placeholder="Nome de Usuário" autocomplete="username">   ______________|
+        </p>                                                                = placeholder -> mantem algo exibido na caixa até ser escrito
+        <p>
+            <label for="senha">Senha:</label>
+            <input type="password" name="senha" id="senha" required minlength="5" maxlength="10" autocomplete="current-password" min="0" max="10" step="0.5">      
+                                                                                    = min/max -> NÚMERO min e max que aceita, algo entre eles / step -> passo da mudança de número
+                                                                                    = required -> não avança o form até preencher / min/maxlength -> min e max de caractereres
+        </p>
+        <p>
+            <label for="data">Data:</label>
+            <input type="date" name="data" id="data" value="2026-12-08">   = com type=date pode colocar automaticamente uma data usando "value" *a data precisa ser ano-mês-dia dentro do value*
+        </p>
+    </form>
+
+
+    <form action="cadastro.php">
+        <fieldset>                                              = agrupa os inputs em um grupo
+            <legend>Informações para contato</legend>           = especifica o tipo de grupo 
+            <p>
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email">
+            </p>
+            <p>
+                <label for="tel">Número de Telefone:</label>
+                <input type="tel" name="tel" id="tel">          = ESTUDAR SOBRE "RegEx" DEPOIS para padronizar o que pode ser colocado no input
+            </p>
+        </fieldset>
+    </form>
+
+
+    <fieldset>
+        <legend>Sexo</legend>
+        <input type="radio" name="sex" id="sexm"><label for="sex">Masculino</label><br>   = radio só permite marcar um SE usar o mesmo NAME, o id pode ser diferente
+        <input type="radio" name="sex" id="sexf"><label for="sex">Feminino</label>
+    </fieldset>
+    <fieldset>
+        <legend>Esportes</legend>
+        <input type="checkbox" name="fut" id="fut" checked> <label for="fut">Futebol</label> <br>   = checkbox é uma caixinha padrão pra marcar, da pra marcar mais de um
+        <input type="checkbox" name="basq" id="basq"> <label for="basq">Basquete</label> <br>       = 'checked' já deixa a opção marcada quando abrir o form
+        <input type="checkbox" name="tenis" id="tenis"> <label for="tenis">Tênis</label>
+    </fieldset>
+
+
+    <form action="cadastro.php" method="post">              = sempre usar o 'post' quando usar o input 'file'
+        <p>
+            <label for="cor">Cor:</label>
+            <input type="color" name="cor" id="cor" value="#00ff00">    = value determina o valor base que ja vai aparecer quando abrir o form
+        </p>
+        <p>
+            <label for="satisf"></label>
+            <input type="range" name="satisf" id="satisf" min="1" max="10" value="8">       = range é uma barrinha que controla a quantidade, min e max controla essa quantidade
+        </p>
+        <p>
+            <label for="foto">Foto de perfil</label>
+            <input type="file" name="foto" id="foto">       = sempre que usar o input 'file' usar o method 'post'
+        </p>
+    </form>
+
+
+    <form action="cadastro.php" method="post">
+        <p>
+            <label for="est">Estado</label>
+            <select name="est" id="est">                                        = cria uma lista fixa pra selecionar alguma opção
+                    <option value="" selected>Escolha um Estado</option>
+                <optgroup label="Sudeste">                                      = cria um grupo de opções da lista, label vc nomeia esse grupo pra aparecer na lista
+                    <option value="SP">São Paulo</option>                       = <option> é uma das opções, value vai ser o código a ser enviado pro arquivo de controle (PHP nesse caso)
+                    <option value="RJ">Rio de Janeiro</option>
+                </optgroup>
+                <optgroup label="Nordeste">
+                    <option value="CE">Ceará</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                </optgroup>
+            </select>
+        </p>
+        <p>
+            <label for="prof">Profissão</label>
+            <input type="text" name="prof" id="prof" list="listprof">           = no input precisa ter 'list='nome do id do datalist''
+            <datalist id="listprof">                                            = tmb é uma lista mas aqui é possível adicionar na caixa algo que não esteja na lista, basta ter o id e colocar o 'list' no input
+                <option value="ADM">Administrador</option>                      = option mais uma vez pra aparecer as opções na tela
+                <option value="DEV">Desenvolvedor</option>
+            </datalist>
+        </p>
+        <p>
+            <label for="msg">Mensagem:</label>                  
+            <textarea name="msg" id="msg" cols="30" rows="10"></textarea>       = cria uma caixa de texto para o visitante do site escrever oq quiser
+        </p>                                                                    = 'cols' e 'rows' define o tamanho inicial da caixa (mas a caixa é infinita) (usar o textarea é bom usar o method 'post' tmb)
+    </form>
+
+
+    <form action="cadastro.php">
+        <p>
+            <label for="num1">Número 1:</label>
+            <input type="number" name="num1" id="num1" oninput="soma.innerHTML = Number(num1.value) + Number(num2.value)">
+        </p>
+        <p>
+            <label for="num2">Número 2:</label>
+            <input type="number" name="num2" id="num2" oninput="soma.innerHTML = Number(num1.value) + Number(num2.value)">
+        </p>
+        <p>
+            <label for="soma">Soma:</label>
+            <output name="soma" id="soma">0</output>                                                                                    = output vai mostrar algo na tela, a forma pra fazer isso é com JavaScript
+        </p>                                                                                                                              mas dentro do <input> vai ser colocado 'oninput=""' 
+
+        <p>
+            <label for="num">Número:</label>
+            <input type="range" name="num" id="num" min="0" max="10" value="5" oninput="val.innerHTML = Number(num.value)">
+            <output id="val">5</output>
+        </p>
+
+        <p>
+            <label for="ano">Em que ano nasceu:</label>
+            <input type="number" name="ano" id="ano" min="1940" max="2026" oninput="calcIdade()">
+        </p>
+        <p>
+            <label for="idade">Sua idade é:</label>
+            <output id="idade">0</output>
+        </p>
+    </form>
+
+    <script>
+        function calcIdade() {
+            let atual = new Date().getFullYear()
+            idade.innerHTML = Number(atual) - Number(ano.value)
+        }
+    </script>
