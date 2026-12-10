@@ -543,3 +543,13 @@ FORMULÁRIOS
             idade.innerHTML = Number(atual) - Number(ano.value)
         }
     </script>
+
+
+MEDIA QUERIES
+
+    <link rel="stylesheet" href="estilos/tela.css" media="screen">                  = no arquivo css as modificações só serão mostradas na midia especificadada aqui
+    <link rel="stylesheet" href="estilos/impressora.css" media="print">
+
+    MEDIA FEATURES
+        
+        
