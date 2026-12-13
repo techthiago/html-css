@@ -552,9 +552,10 @@ MEDIA QUERIES
     <link rel="stylesheet" href="estilos/style.css" media="all">                    = as configurações feitas aqui vale para todos os dois tipos
 
     MEDIA FEATURES 
-
+        ORIENTATION ---
+        
         <link rel="stylesheet" href="estilos/style.css" media="all">
-        <link rel="stylesheet" href="estilos/retrato.css" media="screen and (orientation: portrait)">           = media features é entre ()
-        <link rel="stylesheet" href="estilos/paisagem.css" media="screen and (orientation: landscape)">
+        <link rel="stylesheet" href="estilos/retrato.css" media="screen and (orientation: portrait)">           = media features é entre () / oq for feito no (portrait) so aparece quando o dispositivo 
+        <link rel="stylesheet" href="estilos/paisagem.css" media="screen and (orientation: landscape)">                                                                                 tiver na horizontal
         
         
