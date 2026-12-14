@@ -552,10 +552,31 @@ MEDIA QUERIES
     <link rel="stylesheet" href="estilos/style.css" media="all">                    = as configurações feitas aqui vale para todos os dois tipos
 
     MEDIA FEATURES 
-        ORIENTATION ---
+        ORIENTATION --- Projetos completos/maiores
         
         <link rel="stylesheet" href="estilos/style.css" media="all">
         <link rel="stylesheet" href="estilos/retrato.css" media="screen and (orientation: portrait)">           = media features é entre () / oq for feito no (portrait) so aparece quando o dispositivo 
         <link rel="stylesheet" href="estilos/paisagem.css" media="screen and (orientation: landscape)">                                                                                 tiver na horizontal
         
+        @MEDIA SCREEN
+
+        @media screen and (orientation: portrait) = oq for colocado aqui so vai ser mostrado quando tiver no modo retrato
+
+        @media screen and (orientation: landscape)
+
+    TYPICAL DEVICE BREAKPOINTS  
+        --- Tamanho Padrão ---
+        Pequenas Telas: até 600px
+        Celular: de 600px até 768px
+        Tablet: de 768px até 992px
+        Desktop: 992px até 1200px
+        TV/Grandes Telas: acima de 1200px 
+
+        --- Tamanho Atual segundo Frameworks (2026)
+        Pequenas Telas e Celular: até 480px
+        Tablet e Foldables: 481px - 1024px
+        Desktop e Laptops: 1025px - 1600px
+        TV e Monitores Ultra-Wide:  acima de 1601px
         
+        
+        Ex: @media screen and (min-width: 600px) and (max-width: 768px)
