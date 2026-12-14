@@ -132,7 +132,9 @@ MAIS ALGUMAS COISAS
 
     vertical-align: top/bottom/middle;                  /* alinhamento vertical (particularmente melhor pra ser usado em tabelas) 
 
-    ::-webkit-scrollbar {                                = deixa a barra de scroll invisivel 
+    cursor: pointer;                                    = quando passa o mouse em cima vira muda o cursor (nesse caso para a mãozinha)
+
+    ::-webkit-scrollbar {                               = deixa a barra de scroll invisivel 
             width: 0;
             height: 0;
     }
