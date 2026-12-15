@@ -181,6 +181,8 @@ MAIS ALGUMAS COISAS
 
     div:hover                                           /* hover = quando o mouse passa sobre o elemento | isso é um estado especial ou seja é uma pseudo-classe */
 
+    input:focus-within                                    /* focus-within = quando a caixa esta clicada (utilizada em forms)
+ 
 SOBRE MODELO DE CAIXAS
 
     Algumas configurações:
@@ -436,15 +438,15 @@ FORMULÁRIOS
 
 
     <form action="cadastro.php">
-        <fieldset>                                              = agrupa os inputs em um grupo
-            <legend>Informações para contato</legend>           = especifica o tipo de grupo 
+        <fieldset>                                                              = agrupa os inputs em um grupo
+            <legend>Informações para contato</legend>                           = especifica o tipo de grupo 
             <p>
                 <label for="email">E-mail:</label>
                 <input type="email" name="email" id="email">
             </p>
             <p>
                 <label for="tel">Número de Telefone:</label>
-                <input type="tel" name="tel" id="tel">          = ESTUDAR SOBRE "RegEx" DEPOIS para padronizar o que pode ser colocado no input
+                <input type="tel" name="tel" id="tel">                          = ESTUDAR SOBRE "RegEx" DEPOIS para padronizar o que pode ser colocado no input
             </p>
         </fieldset>
     </form>
@@ -582,3 +584,9 @@ MEDIA QUERIES
         
         
         Ex: @media screen and (min-width: 600px) and (max-width: 768px)
+
+ICONES
+    Google fonts -> icons -> copia o link css -> adiciona o <span> no HTML
+        <span class="material-symbols-outlined"> person </span>                 = "person" -> o nome do icon
+                                                    
+

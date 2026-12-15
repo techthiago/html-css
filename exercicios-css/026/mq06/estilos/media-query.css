@@ -1,0 +1,91 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 768px) and (max-width: 1000px) {
+    body {
+        background: linear-gradient(to top, #49a09d, #5f2c82);
+    }
+    
+    main {
+        width: 85vw;
+        height: 400px;
+    }
+
+    main div#imagem {
+        float: left;
+        width: 30%;
+        height: 100%;
+    }
+
+    main section {
+        float: right;
+        width: 70%;
+    }
+
+    main section h1 {
+        font-size: 2em;
+    }
+
+    main section p {
+        font-size: 1.1em;
+    }
+
+    form p span.material-symbols-outlined{
+        font-size: 1.5em;
+        }
+
+    form input {
+        font-size: 0.8em;
+        width: calc(100% - 49px);
+        transform: translateY(1.5px);
+    }
+
+    main a {
+        font-size: 1em;
+    }
+
+}
+
+@media screen and (min-width:1000px) {
+    body {
+        background: linear-gradient(to top, #49a09d, #5f2c82);
+    }
+
+    main {
+        width: 990px;
+        height: 500px;
+    }
+
+    main div#imagem {
+        float: right;
+        width: 45%;
+        height: 100%;
+    }
+
+    main section {
+        float: left;
+        width: 55%;
+    }
+
+    main section h1 {
+        font-size: 2em;
+    }
+
+    main section p {
+        font-size: 1.1em;
+    }
+
+    form p span.material-symbols-outlined{
+        font-size: 1.5em;
+    }
+
+    form input {
+        font-size: 0.8em;
+        width: calc(100% - 49px);
+        transform: translateY(1.5px);
+    }
+
+    main a {
+        font-size: 1em;
+    }
+
+}
