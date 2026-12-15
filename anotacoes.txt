@@ -589,4 +589,8 @@ ICONES
     Google fonts -> icons -> copia o link css -> adiciona o <span> no HTML
         <span class="material-symbols-outlined"> person </span>                 = "person" -> o nome do icon
                                                     
+FLEXBOX
+    CONTEINER   = display: flex   
+
+        ITEM    = flex: auto
 
