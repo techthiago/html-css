@@ -592,5 +592,16 @@ ICONES
 FLEXBOX
     CONTEINER   = display: flex   
 
-        ITEM    = flex: auto
+                        flex-direction (define a direção em linha ou coluna)
+                            flex-direction: row;                            (disposição em linha da ESQUERDA pra DIREITA) -> (é o padrão já usado)
+                            flex-direction: row-reverse;                    (disposição em linha da DIREITA pra ESQUERDA) <-
+                            flex-direction: column;                         (disposição em coluna da CIMA pra BAIXO) ↓
+                            flex-direction: column-reverse;                 (disposição em coluna de BAIXO pra CIMA) ↑
 
+                        Eixos (axis)
+                            main-axis (row = horizontal | column = vertical) / inicia no "main-start" e acaba no "main-end" / o ponto de inicio e fim muda de acordo com o flex-direction, seguindo o mesmo padrão
+                            cross-axis (row = vertical | column = horizontal) / inicia no "cross-start" e acaba no "cross-end" / o ponto de inicio e fim muda de acordo com o flex-direction, seguindo o mesmo padrão
+
+
+        ITEM    = flex: auto
+                            (assim os itens na div vão ficar 'espremidos' / sempre vai ocupar toda a LARGURA possivel da div)
