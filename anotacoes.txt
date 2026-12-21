@@ -592,15 +592,40 @@ ICONES
 FLEXBOX
     CONTEINER   = display: flex   
 
-                        flex-direction (define a direção em linha ou coluna)
-                            flex-direction: row;                            (disposição em linha da ESQUERDA pra DIREITA) -> (é o padrão já usado)
-                            flex-direction: row-reverse;                    (disposição em linha da DIREITA pra ESQUERDA) <-
-                            flex-direction: column;                         (disposição em coluna da CIMA pra BAIXO) ↓
-                            flex-direction: column-reverse;                 (disposição em coluna de BAIXO pra CIMA) ↑
+        flex-direction (define a direção em linha ou coluna)
+            flex-direction: row;                            (disposição em linha da ESQUERDA pra DIREITA) -> (é o padrão já usado quando não especificadado)
+            flex-direction: row-reverse;                    (disposição em linha da DIREITA pra ESQUERDA) <-
+            flex-direction: column;                         (disposição em coluna da CIMA pra BAIXO) ↓
+            flex-direction: column-reverse;                 (disposição em coluna de BAIXO pra CIMA) ↑
 
-                        Eixos (axis)
-                            main-axis (row = horizontal | column = vertical) / inicia no "main-start" e acaba no "main-end" / o ponto de inicio e fim muda de acordo com o flex-direction, seguindo o mesmo padrão
-                            cross-axis (row = vertical | column = horizontal) / inicia no "cross-start" e acaba no "cross-end" / o ponto de inicio e fim muda de acordo com o flex-direction, seguindo o mesmo padrão
+        axis (eixos)
+            main-axis (row = horizontal | column = vertical) / inicia no "main-start" e acaba no "main-end" / o ponto de inicio e fim muda de acordo com o flex-direction, seguindo o mesmo padrão
+            cross-axis (row = vertical | column = horizontal) / inicia no "cross-start" e acaba no "cross-end" / o ponto de inicio e fim muda de acordo com o flex-direction, seguindo o mesmo padrão
+
+        flex-wrap (define o comportamento e a 'quebra' de conteúdos dentro do conteiner)
+            flex-wrap: nowrap;                              (não quebra a linha dos itens e 'encolhe' os itens o maximo possivel) (é o padrão já usado quando não especificadado)
+            flex-wrap: wrap;                                (quebra de linha quando acaba o espaço) (quebra a linha no sendido CROSS-END do CROSS-AXIS)
+            flex-wrap: wrap-reverse;                        (quebra de linha quando acaba o espaço) (quebra a linha no sendido CROSS-START do CROSS-AXIS)
+
+        flex-flow (soma de 'flex-direction' + 'flex-wrap') (RECOMENDADO USAR ASSIM)
+            flex-flow: row wrap:
+
+        justify-content (alinha o conteúdo de acordo com o MAIN-AXIS)
+            justify-content: flex-start;                    (vai alinhar considerando o MAIN-START, o primeiro item vai grudar no START) (é o padrão já usado quando não especificadado)
+            justify-content: flex-end;                      (vai alinhar considerando o MAIN-END, o primeiro item vai grudar no END)
+            justify-content: center;                        (vai alinhar os itens no meio do MAIN-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)
+            justify-content: space-between;                 (vai colocar o 1º item no MAIN-START e o último item no MAIN-END, e os outros itens são distribuidos no meio igualmente)
+            justify-content: space-evenly;                  (da o espaçamento entre os itens igualmente, NÃO VAI tocar o START e nem o END)
+            justify-content: space-around;                  (da o espaçamento X na frente e atrás de todos os itens, tmb não toca start/end, mas o espaço entre os outros é dobrado)
+
+        align-items (alinha o conteúdo de acordo com o CROSS-AXIS)
+            align-items: stretch;                           (ao aumentar o tamanho do CROSS-AXIS (ex: aumento o height) os itens vão esticar) (é o padrão já usado quando não especificadado)
+            align-itens: flex-start;                        (vai alinhar considerando o CROSS-START, o primeiro item vai grudar no START)
+            align-itens: flex-end;                          (vai alinhar considerando o CROSS-END, o primeiro item vai grudar no END)
+            align-itens: center;                            (vai alinhar os itens no meio do CROSS-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)
+
+        Para alinhar um item no centro completo da tela ou da div, só usar o 'center' no 'justify-content' e no 'align-items'
+
 
 
         ITEM    = flex: auto
