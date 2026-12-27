@@ -624,9 +624,18 @@ FLEXBOX
             align-itens: flex-end;                          (vai alinhar considerando o CROSS-END, o primeiro item vai grudar no END)
             align-itens: center;                            (vai alinhar os itens no meio do CROSS-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)
 
-        Para alinhar um item no centro completo da tela ou da div, só usar o 'center' no 'justify-content' e no 'align-items'
+                                            Para alinhar um item no centro completo da tela ou da div, só usar o 'center' no 'justify-content' e no 'align-items'
+
+        align-content (alinha os elementos no CROSS-AXIS quando estão empacotados)
+            align-content: stretch                          (divide o número de linhas de itens dentro do conteiner e separa em um tamanho igual e estica os itens para preencher o espaço das linhas)
+            align-content: flex-start;                      (vai alinhar considerando o CROSS-START, a primeira linha de itens vai grudar no START, a parte próxima do CROSS-END vai ficar em branco)
+            align-content: flex-end;                        (vai alinhar considerando o CROSS-END, a primeira linha de itens vai grudar no END, a parte próxima do CROSS-START vai ficar em branco)
+            align-content: center;                          (vai alinhar os itens no meio do CROSS-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)
+            align-content: space-between;                   (vai colocar a primeira linha de itens no MAIN-START e a última linha de itens no MAIN-END, e os outros itens são distribuidos no meio igualmente)
+            align-content: space-evenly;                    (da o espaçamento entre as linhas de itens igualmente, NÃO VAI tocar o START e nem o END)
+            align-content: space-around;                    (da o espaçamento X na frente e atrás de todas as linhas de itens, tmb não toca start/end, mas o espaço entre os outros é dobrado)
 
 
 
-        ITEM    = flex: auto
+    ITEM    = flex: auto
                             (assim os itens na div vão ficar 'espremidos' / sempre vai ocupar toda a LARGURA possivel da div)
