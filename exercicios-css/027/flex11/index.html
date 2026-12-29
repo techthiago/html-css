@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+    <style>
+        div.conteiner {
+            background-color: blue;
+            display: flex;
+            flex-flow: row nowrap;
+        }
+
+        div.item1 {
+            background-color: aqua;
+            text-align: center;
+            border: 1px solid black;
+            flex-basis: 150px;
+            flex-shrink: 1;
+            flex-grow: 1;
+        }
+
+        #a1 {
+            flex-basis: 150px;
+            flex-shrink: 0;
+            flex-grow: 1;
+        }
+
+        #b1 {
+            flex-basis: 150px;
+            flex-shrink: 2;
+            flex-grow: 0;
+        }
+
+        #c1 {
+            flex-basis: 150px;
+            flex-shrink: 1;
+            flex-grow: 2;
+        }
+
+        #a2 {
+            flex-basis: 150px;
+            flex-shrink: 2;
+            flex-grow: 0;
+        }
+
+        #b2 {
+            flex-basis: 150px;
+            flex-shrink: 0;
+            flex-grow: 2;
+        }
+
+        #c2 {
+            flex-basis: 150px;
+            flex-shrink: 1;
+            flex-grow: 1;
+        }
+
+        #a3 {
+            flex-basis: 150px;
+            flex-shrink: 1;
+            flex-grow: 2;
+        }
+
+        #b3 {
+            flex-basis: 150px;
+            flex-shrink: 0;
+            flex-grow: 0;
+        }
+
+        #c3 {
+            flex-basis: 150px;
+            flex-shrink: 2;
+            flex-grow: 1;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="conteiner">
+        <div class="item1" id="a1">A</div>
+        <div class="item1" id="b1">B</div>
+        <div class="item1" id="c1">C</div>
+    </div>
+    <div class="conteiner">
+        <div class="item1" id="a2">A</div>
+        <div class="item1" id="b2">B</div>
+        <div class="item1" id="c2">C</div>
+    </div>
+    <div class="conteiner">
+        <div class="item1" id="a3">A</div>
+        <div class="item1" id="b3">B</div>
+        <div class="item1" id="c3">C</div>
+    </div>
+</body>
+</html>

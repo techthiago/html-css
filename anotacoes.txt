@@ -611,7 +611,7 @@ FLEXBOX
             flex-flow: row wrap:
 
         justify-content (alinha o conteúdo de acordo com o MAIN-AXIS)
-            justify-content: flex-start;                    (vai alinhar considerando o MAIN-START, o primeiro item vai grudar no START) (é o padrão já usado quando não especificadado)
+            justify-content: flex-start;                    (vai alinhar considerando o MAIN-START, o primeiro item vai grudar no START) (é o padrão )
             justify-content: flex-end;                      (vai alinhar considerando o MAIN-END, o primeiro item vai grudar no END)
             justify-content: center;                        (vai alinhar os itens no meio do MAIN-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)
             justify-content: space-between;                 (vai colocar o 1º item no MAIN-START e o último item no MAIN-END, e os outros itens são distribuidos no meio igualmente)
@@ -635,7 +635,28 @@ FLEXBOX
             align-content: space-evenly;                    (da o espaçamento entre as linhas de itens igualmente, NÃO VAI tocar o START e nem o END)
             align-content: space-around;                    (da o espaçamento X na frente e atrás de todas as linhas de itens, tmb não toca start/end, mas o espaço entre os outros é dobrado)
 
+    ITEM     
+        
+        order (reordena os itens | vai seguir ordem numerica | o comando é colocado em cada item individualmente)
+            order: 0                                        (é o padrão já usado quando não especificadado)
 
+        align-self (alinha no CROSS-AXIS/alinhamento vertical | o comando é colocado em cada item individualmente)
+            align-self: auto                                (herda o alinhamento vertical do conteiner, align-content ou align-item) (é o padrão já usado quando não especificadado)                     
+            align-self: flex-start                          (alinha no CROSS-START)
+            align-self: flex-end                            (alinha no CROSS-END)
+            align-self: center                              (alinha no meio )
+            align-self: stretch                             (puxa para ocupar todo o CROSS-AXIS)
 
-    ITEM    = flex: auto
-                            (assim os itens na div vão ficar 'espremidos' / sempre vai ocupar toda a LARGURA possivel da div)
+        flex-basis (define o tamanho do item no MAIN-AXIS | o comando é colocado em cada item individualmente)
+            flex-basis: auto                                (a largura dos itens vai depender do tamanho do conteúdo deles) (é o padrão já usado quando não especificadado)
+            flex-basis: 200px                               (definindo um tamnho fixo para o item independente do tamanho do conteúdo ele vai manter o tamanho)
+        
+        flex-grow (o quanto pode crescer)
+            flex-grow: 0                                    (0 = não permite crescimento) (é o padrão já usado quando não especificadado)
+            flex-grow: 1                                    (1 = permite crescimento)
+            flex-grow:                                      (valores maiores que 1 crescem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 crece o dobro do 1 pois 2 é o dobro de 1)
+
+        flex-shrink (o quanto pode encolher)
+            flex-shrink: 1                                  (1 = permite encolhimento) (é o padrão já usado quando não especificadado)
+            flex-shrink: 0                                  (0 = não permite encolhimento)
+            flex-shrink:                                    (valores maiores que 1 encolhem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 encolhe o dobro do 1 pois 2 é o dobro de 1)
