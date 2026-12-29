@@ -660,3 +660,10 @@ FLEXBOX
             flex-shrink: 1                                  (1 = permite encolhimento) (é o padrão já usado quando não especificadado)
             flex-shrink: 0                                  (0 = não permite encolhimento)
             flex-shrink:                                    (valores maiores que 1 encolhem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 encolhe o dobro do 1 pois 2 é o dobro de 1)
+
+        flex (soma os outros parametros flex)
+            flex: 0 1 200px                                 (primeiro = grow / segundo = shrink / terceiro = basis)
+            flex: initial                                   (significa que vai deixar tudo da forma automatica, ou seja: GROW = 0 / SHRINK = 1 / BASIS = auto)
+            flex: none                                      (significa que nada vai ser flexivél, ou seja: GROW = 0 / SHRINK = 0 / BASIS = auto)
+            flex: auto                                      (significa que tudo vai ser flexivél, ou seja: GROW = 1 / SHRINK = 1 / BASIS = auto)
+            flex: 3                                         (3 ou outro número vai mudar apenas do GROW para esse valor, ficaria a mesma coisa que flex: 3 1 auto;)
