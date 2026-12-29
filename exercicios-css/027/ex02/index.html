@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo Flex</title>
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    main {
+        background-color: #7fffd4;
+        padding: 20px;
+
+        
+        display: flex;
+        flex-flow: column nowrap;
+    }
+
+    .media-text {
+        display: flex;
+        flex-flow: row wrap-reverse;
+        justify-content: space-between;
+    }
+
+    .text-media {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-between;
+    }
+
+    .text {
+        flex: 1 1 500px;
+    }
+
+    .media {
+        flex: 1 1 500px;
+    }
+
+    main p {
+        padding: 10px;
+    }
+
+    img {
+        display: block;
+        margin: auto;
+        width: 90%;
+    }
+
+    iframe {
+        display: block;
+        margin: auto;
+        padding: 10px 0px;
+        width: 90%;
+    }
+
+</style>
+<body>
+    <header>
+        <h1>Exemplo</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis earum laudantium distinctio quasi iste nesciunt illum rerum illo impedit. Et velit delectus dolorum voluptates! Velit repellendus ea amet aperiam error.</p>
+    </header>
+    <main>
+        <section class="media-text">
+            <div class="text">
+                <h2>Elemento Media -> Text</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa corrupti suscipit ea voluptate quidem expedita recusandae quas eligendi, perferendis laboriosam assumenda aliquid iste repellendus beatae quos, sint illum non nostrum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, expedita. Neque dolore aut nostrum natus corporis, voluptatem corrupti debitis laboriosam iusto harum obcaecati fugiat animi quis repellat facere autem maiores!</p>
+            </div>
+            <div class="media">
+                <img src="cinza.png" alt="cinza">
+            </div>
+        </section>
+        <section class="text-media">
+            <div class="text">
+                <h2>Elemento Text -> Media</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum quam iusto voluptatibus distinctio error quidem, ipsam laudantium sit aspernatur ea? Animi aliquam doloremque numquam nulla labore amet impedit natus laborum! Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, maiores recusandae. Iure ducimus quibusdam similique doloremque sint eos rem nulla asperiores minus a ex reprehenderit quo, magni, facere reiciendis possimus.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora tempore, aut quos ea atque corporis repudiandae aspernatur, officiis id vero molestias sunt maiores ipsam enim quaerat! Officia in amet quos.</p>
+            </div>
+            <div class="media">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Jvv3cC6CamE?si=fUlgI5rbzdGnXxJ9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h2>Conteúdo Normal</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore iure reprehenderit at unde architecto, harum nam qui quos natus deleniti nihil dolorum sapiente autem fugit doloribus magnam dicta, modi sunt. Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, vel expedita magni omnis provident hic ratione tempora quia corrupti totam ipsam id ipsum, modi corporis cumque reiciendis maxime amet. Possimus.</p>
+    </footer>
+</body>
+</html>
