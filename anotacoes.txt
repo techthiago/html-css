@@ -618,15 +618,18 @@ FLEXBOX
             justify-content: space-evenly;                  (da o espaçamento entre os itens igualmente, NÃO VAI tocar o START e nem o END)
             justify-content: space-around;                  (da o espaçamento X na frente e atrás de todos os itens, tmb não toca start/end, mas o espaço entre os outros é dobrado)
 
-        align-items (alinha o conteúdo de acordo com o CROSS-AXIS)
+        gap (adiciona um espaço fixo que vc define)
+            gap: 10px;                                      (cada item vai ter 10px de espaçamento, ele já conta o espaçamento nos dois eixos)
+            row-gap: 10px;                                  (cada linha vai ter 10px de espaçamento)
+            column-gap: 10px;                               (cada coluna vai ter 10px de espaçamento)
+
+        align-items (alinha o conteúdo de acordo com o CROSS-AXIS, cada elemento em seus respectivos main-axis e cross-axis)
             align-items: stretch;                           (ao aumentar o tamanho do CROSS-AXIS (ex: aumento o height) os itens vão esticar) (é o padrão já usado quando não especificadado)
             align-itens: flex-start;                        (vai alinhar considerando o CROSS-START, o primeiro item vai grudar no START)
             align-itens: flex-end;                          (vai alinhar considerando o CROSS-END, o primeiro item vai grudar no END)
-            align-itens: center;                            (vai alinhar os itens no meio do CROSS-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)
+            align-itens: center;                            (vai alinhar os itens no meio do CROSS-AXIS, deixando possiveis espaços em branco iguais nas duas extremidades do conteiner)                 
 
-                                            Para alinhar um item no centro completo da tela ou da div, só usar o 'center' no 'justify-content' e no 'align-items'
-
-        align-content (alinha os elementos no CROSS-AXIS quando estão empacotados)
+        align-content (alinha os elementos no CROSS-AXIS quando estão empacotados, todos os elementos de uma vez só)
             align-content: stretch                          (divide o número de linhas de itens dentro do conteiner e separa em um tamanho igual e estica os itens para preencher o espaço das linhas)
             align-content: flex-start;                      (vai alinhar considerando o CROSS-START, a primeira linha de itens vai grudar no START, a parte próxima do CROSS-END vai ficar em branco)
             align-content: flex-end;                        (vai alinhar considerando o CROSS-END, a primeira linha de itens vai grudar no END, a parte próxima do CROSS-START vai ficar em branco)
@@ -635,35 +638,38 @@ FLEXBOX
             align-content: space-evenly;                    (da o espaçamento entre as linhas de itens igualmente, NÃO VAI tocar o START e nem o END)
             align-content: space-around;                    (da o espaçamento X na frente e atrás de todas as linhas de itens, tmb não toca start/end, mas o espaço entre os outros é dobrado)
 
-    ITEM     
+                Para alinhar um item no centro completo da tela ou da div, só usar o 'center' no 'justify-content' no 'align-items' e no 'align-content'
+
+    ITEM        
         
         order (reordena os itens | vai seguir ordem numerica | o comando é colocado em cada item individualmente)
-            order: 0                                        (é o padrão já usado quando não especificadado)
+            order: 0;                                       (é o padrão já usado quando não especificadado)
 
         align-self (alinha no CROSS-AXIS/alinhamento vertical | o comando é colocado em cada item individualmente)
-            align-self: auto                                (herda o alinhamento vertical do conteiner, align-content ou align-item) (é o padrão já usado quando não especificadado)                     
-            align-self: flex-start                          (alinha no CROSS-START)
-            align-self: flex-end                            (alinha no CROSS-END)
-            align-self: center                              (alinha no meio )
-            align-self: stretch                             (puxa para ocupar todo o CROSS-AXIS)
+            align-self: auto;                               (herda o alinhamento vertical do conteiner, align-content ou align-item) (é o padrão já usado quando não especificadado)                     
+            align-self: flex-start;                         (alinha no CROSS-START)
+            align-self: flex-end;                           (alinha no CROSS-END)
+            align-self: center;                             (alinha no meio )
+            align-self: stretch;                            (puxa para ocupar todo o CROSS-AXIS)
 
         flex-basis (define o tamanho do item no MAIN-AXIS | o comando é colocado em cada item individualmente)
-            flex-basis: auto                                (a largura dos itens vai depender do tamanho do conteúdo deles) (é o padrão já usado quando não especificadado)
-            flex-basis: 200px                               (definindo um tamnho fixo para o item independente do tamanho do conteúdo ele vai manter o tamanho)
+            flex-basis: auto;                               (a largura dos itens vai depender do tamanho do conteúdo deles) (é o padrão já usado quando não especificadado)
+            flex-basis: 200px;                              (definindo um tamnho fixo para o item independente do tamanho do conteúdo ele vai manter o tamanho)
         
         flex-grow (o quanto pode crescer)
-            flex-grow: 0                                    (0 = não permite crescimento) (é o padrão já usado quando não especificadado)
-            flex-grow: 1                                    (1 = permite crescimento)
-            flex-grow:                                      (valores maiores que 1 crescem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 crece o dobro do 1 pois 2 é o dobro de 1)
+            flex-grow: 0;                                   (0 = não permite crescimento) (é o padrão já usado quando não especificadado)
+            flex-grow: 1;                                   (1 = permite crescimento)
+            flex-grow:  ;                                   (valores maiores que 1 crescem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 crece o dobro do 1 pois 2 é o dobro de 1)
 
         flex-shrink (o quanto pode encolher)
-            flex-shrink: 1                                  (1 = permite encolhimento) (é o padrão já usado quando não especificadado)
-            flex-shrink: 0                                  (0 = não permite encolhimento)
-            flex-shrink:                                    (valores maiores que 1 encolhem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 encolhe o dobro do 1 pois 2 é o dobro de 1)
+            flex-shrink: 1;                                 (1 = permite encolhimento) (é o padrão já usado quando não especificadado)
+            flex-shrink: 0;                                 (0 = não permite encolhimento)
+            flex-shrink:  ;                                 (valores maiores que 1 encolhem em proporção com os outros itens, se um vale 1 e outro vale 2, o 2 encolhe o dobro do 1 pois 2 é o dobro de 1)
 
         flex (soma os outros parametros flex)
-            flex: 0 1 200px                                 (primeiro = grow / segundo = shrink / terceiro = basis)
-            flex: initial                                   (significa que vai deixar tudo da forma automatica, ou seja: GROW = 0 / SHRINK = 1 / BASIS = auto)
-            flex: none                                      (significa que nada vai ser flexivél, ou seja: GROW = 0 / SHRINK = 0 / BASIS = auto)
-            flex: auto                                      (significa que tudo vai ser flexivél, ou seja: GROW = 1 / SHRINK = 1 / BASIS = auto)
-            flex: 3                                         (3 ou outro número vai mudar apenas do GROW para esse valor, ficaria a mesma coisa que flex: 3 1 auto;)
+            flex: 0 1 200px;                                (primeiro = grow / segundo = shrink / terceiro = basis)
+            flex: initial;                                  (significa que vai deixar tudo da forma automatica, ou seja: GROW = 0 / SHRINK = 1 / BASIS = auto)
+            flex: none;                                     (significa que nada vai ser flexivél, ou seja: GROW = 0 / SHRINK = 0 / BASIS = auto)
+            flex: auto;                                     (significa que tudo vai ser flexivél, ou seja: GROW = 1 / SHRINK = 1 / BASIS = auto)
+            flex: 3;                                        (3 ou outro número vai mudar apenas do GROW para esse valor, ficaria a mesma coisa que flex: 3 1 auto;)
+
