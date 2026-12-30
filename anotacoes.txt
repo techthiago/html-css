@@ -121,6 +121,9 @@ FONTE E ESTILO DE TEXTO
                                                                                                             - embedded-opentype 
                                                                                                             - truetype-aat (Apple Advanced Typography) */
                                                                                                             
+    Colocar fonte no arquivo HTML puxando o url de um site
+        Precisa ir até o site como o Google Fonts e copiar todos os imports de link stylesheet para colocar no head do HTML
+
 MAIS ALGUMAS COISAS
     text-indent: 60px;                                  /* text-indent = é um "tab", joga o inicio do texto pra dentro */
 
