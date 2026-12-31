@@ -593,7 +593,7 @@ ICONES
         <span class="material-symbols-outlined"> person </span>                 = "person" -> o nome do icon
                                                     
 FLEXBOX
-    CONTEINER   = display: flex   
+    CONTAINER =     display: flex   
 
         flex-direction (define a direção em linha ou coluna)
             flex-direction: row;                            (disposição em linha da ESQUERDA pra DIREITA) -> (é o padrão já usado quando não especificadado)
@@ -675,4 +675,39 @@ FLEXBOX
             flex: none;                                     (significa que nada vai ser flexivél, ou seja: GROW = 0 / SHRINK = 0 / BASIS = auto)
             flex: auto;                                     (significa que tudo vai ser flexivél, ou seja: GROW = 1 / SHRINK = 1 / BASIS = auto)
             flex: 3;                                        (3 ou outro número vai mudar apenas do GROW para esse valor, ficaria a mesma coisa que flex: 3 1 auto;)
+
+GRID LAYOUT 
+
+                grid CONTAINER = toda a grade externa
+
+                grid TRACK = toda uma linha/coluna em sequência 
+
+                    ROW TRACK = uma track em linha, na horizontal
+
+                    COLUMN TRACK = uma track em coluna, na vertical
+
+                grid ITEM = um item dentro da grade, no cruzamento de uma Row Track com uma Column Track
+
+                grid LINES = "linhas" da grade, que formam o formato da grade, essas linhas delimitam as colunas e as linhas horizontais
+
+                    LINES são númeradas da ESQUERDA para a DIREITA indo de 1 até a última no caso das lines horizontais 
+                        além disso, podem ser númeradas ao contrario, indo da DIREITA para ESQUERDA, nesse caso a contagem fica negativa, iniciando na -1 e indo até a última
+
+                    e LINES são númeradas de CIMA para BAIXO indo de 1 até a última no caso das lines verticais
+                        além disso, podem ser númeradas ao contrario, indo de BAIXO para CIMA, nesse caso a contagem fica negativa, iniciando na -1 e indo até a última
+                
+                grid AREA = um agrupamento de itens na grade
+
+                grid GAP = tamnho de espaço vazio entre itens em uma área
+
+
+    CONTAINER =     display: grid
+
+        grid ()
+            grid: 
+
+
+
+
+    ITEM
 
