@@ -593,7 +593,7 @@ ICONES
         <span class="material-symbols-outlined"> person </span>                 = "person" -> o nome do icon
                                                     
 FLEXBOX
-    CONTAINER =     display: flex   
+    CONTAINER =     display: flex;   
 
         flex-direction (define a direção em linha ou coluna)
             flex-direction: row;                            (disposição em linha da ESQUERDA pra DIREITA) -> (é o padrão já usado quando não especificadado)
@@ -700,14 +700,48 @@ GRID LAYOUT
 
                 grid GAP = tamnho de espaço vazio entre itens em uma área
 
+    CONTAINER =     display: grid;
 
-    CONTAINER =     display: grid
+        grid-template-columns (define a quantidade de colunas)
+            grid-template-columns: auto auto auto;          (auto vai definir uma coluna, a quantidade de auto define a quantidade de colunas, nesse caso 3, pode ser quantidade em px também)
 
-        grid ()
-            grid: 
+        grid-template-row (define o tamanho de cada linha)
+            grid-template-row: 100px 100px 100px;           (quantidade em px vai definir o tamanho da linha nesse caso 100px cada uma das 3 linhas)
 
+        gap (cria um espaçamento em todos os itens)
+            gap: 20px;                                      (espaçamento nesse caso de 20px, tanto em colunas quanto em linhas)
 
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+        align-items (alinhamento VERTICAL de itens)
+            align-items: stretch;                           (os itens esticam até completar a LINHA) (é o padrão já usado quando não especificadado)
+            align-items: start;                             (vai colocar no inicio da linha, na parte de cima)
+            align-items: center;                            (vai alinhar no centro da linha)
+            align-items: end;                               (vai colocar no fim da linha, na parte de baixo)
+
+        justify-items (alinhamento HORIZONTAL de itens)
+            justify-items: stretch;                         (os itens esticam até completar a COLUNA) (é o padrão já usado quando não especificadado)
+            justify-items: start;                           (vai colocar no inicio da coluna, na esquerda)
+            justify-items: center;                          (vai alinhar no centro da coluna)
+            justify-items: end;                             (vai colocar no fim da coluna, na direita)
+
+        align-content (alinhamento VERTICAL de conteúdo)
+            align-content: stretch;                         (vai esticar o conteúdo para preencher todas as linhas) (é o padrão já usado quando não especificadado)
+            align-content: start;                           (o conjunto dos itens, o conteúdo, é colocado na parte de cima do container)
+            align-content: center;                          (vai colocar o conteúdo no centro do container)
+            align-content: end;                             (vai colocar o conteúdo na parte de baixo do container)
+            align-content: space-between;                   (vai separar as linhas colocando a primeira colada em cima e a última colada em baixo, o resto é dividio no meio igualmente)
+            align-content: space-evenly;                    (vai separar as linhas igualmente, o espaço entre elas serão iguais)
+            align-content: space-around;                    (vai separar as linhas onde as linhas do meio tem o dobro de espaço, enquanto a linha de cima e de baixo ficam mais perto da borda)
+            
+        justify-content (alinhamento HORIZONTAL de conteúdo)
+            justify-content: stretch;                       (vai esticar o conteúdo para preencher todas as colunas) (é o padrão já usado quando não especificadado)
+            justify-content: start;                         (o conjunto dos itens, o conteúdo, é colocado na esquerda do container) 
+            justify-content: center;                        (vai colocar o conteúdo no centro do container)
+            justify-content: end;                           (vai colocar o conteúdo na direita do container)
+            justify-content: space-between;                 (vai separar as linhas colocando a primeira colada na esquerda e a última colada na direita, o resto é dividio no meio igualmente)
+            justify-content: space-evenly;                  (vai separar as linhas igualmente, o espaço entre elas serão iguais)
+            justify-content: space-around;                  (vai separar as linhas onde as linhas do meio tem o dobro de espaço, enquanto a linha da esquerda e da direita ficam mais perto da borda)
 
     ITEM
 
