@@ -711,6 +711,15 @@ GRID LAYOUT
         gap (cria um espaçamento em todos os itens)
             gap: 20px;                                      (espaçamento nesse caso de 20px, tanto em colunas quanto em linhas)
 
+
+        grid-auto-row (especifica um tamanho para novas linhas)
+            grid-auto-row: 100px (sempre que por acaso uma linha nova seja adicionada ela vai automaticamente ficar no tamanho definido, nesse caso 100px)
+
+        grid-auto-column (especifica um tamanho para novas colunas)
+            grid-auto-column: 100px (sempre que por acaso uma coluna nova seja adicionada ela vai automaticamente ficar no tamanho definido, nesse caso 100px)
+
+                                ESSES DOIS COMANDOS NÃO SUBSTITUEM O "grid-template-row/columns"
+
     -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
         align-items (alinhamento VERTICAL de itens)
@@ -742,6 +751,20 @@ GRID LAYOUT
             justify-content: space-between;                 (vai separar as linhas colocando a primeira colada na esquerda e a última colada na direita, o resto é dividio no meio igualmente)
             justify-content: space-evenly;                  (vai separar as linhas igualmente, o espaço entre elas serão iguais)
             justify-content: space-around;                  (vai separar as linhas onde as linhas do meio tem o dobro de espaço, enquanto a linha da esquerda e da direita ficam mais perto da borda)
+
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                       == SIMPLIFICADORES ==
+
+        place-items (configura o ALIGN-ITEMS e o JUSTIFY-ITEMS, respectivamente)
+            ex: place-items: stretch center;
+
+        place-content (configura o ALIGN-CONTENT e o JUSTIFY-CONTENT, respectivamente)
+            ex: place-content: start end;
+
+        grid-template (configura o GRID-TEMPLATE-ROW e o GRID-TEMPLATE-COLUMNS, respectivamente)
+            ex: grid-template: 100px 100px 100px / auto auto auto;
+
 
     ITEM
 
