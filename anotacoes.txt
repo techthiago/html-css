@@ -766,5 +766,19 @@ GRID LAYOUT
             ex: grid-template: 100px 100px 100px / auto auto auto;
 
 
+        FRAÇÃO / FRACTION                                   (usada pra definir o tamanho das colunas e das linhas do grid)
+                ex: grid-template-columns: 1fr 1fr 1fr      (nesse caso vai criar 3 colunas de tamanhos iguais, funciona parecido com o encolhimento e crescimento do flexbox, números maiores = maior tamanho)
+                ex: grid-template-columns: 1fr 2fr 1fr      (a 1ª e 3ª coluna vão ter o mesmo tamanho e a 2ª vai ter o dobro, são 4 fractions (1fr + 2fr + 1fr = 4fr) mas 1 coluna ta ocupando o espaço de 2)
+
+
+        FUNÇÃO 
+            repeat =                                       (usada pra repetir valores iguais de grid-template)
+                ex: grid-template-columns: repeat(3, auto);
+                ex: grid-template-rows: repeat(3, 100px);
+                ex: grid-template: repeat(3, 100px) / repeat(3, auto);
+                ex: grid-template: repeat(3, 1fr);
+
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    
     ITEM
 
